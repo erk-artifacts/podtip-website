@@ -14,7 +14,7 @@
 
 const SITE_URLS = {
   // (1) フィードバック用 Google フォームの送信URL（例: https://forms.gle/xxxxx）
-  feedbackFormUrl: "PASTE_FEEDBACK_FORM_URL_HERE",
+  feedbackFormUrl: "https://docs.google.com/forms/d/e/1FAIpQLSeZ3hIXp8O8VImAIhXWKQq2GS7PS_gMR2AdncaEXlw9ci13Fg/viewform",
 
   // (2) プライバシーポリシーに載せるお問い合わせ先のメールアドレス
   //     （例: podtip@example.com）。公開して良いアドレスを書いてください。
