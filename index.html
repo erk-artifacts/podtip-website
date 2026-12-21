@@ -90,8 +90,7 @@
             <h3>リスナーの方へ</h3>
             <ul class="aud-list">
               <li><strong>番組を探して、聴く</strong> — Apple Podcasts に登録された番組を検索・フォロー。続きから再生、次に再生（キュー）、スリープタイマー、速度変更にも対応します</li>
-              <li><strong>気に入った回に ♡ 応援リクエスト</strong> — 「応援したい」の気持ちを、お金を払わずに送れます（匿名・1 番組につき 1 回）</li>
-              <li><strong>「この瞬間に応援」</strong> — ♡ を押したときの聴いている位置（例: 12:34）も添えて届くので、「このお話が好きでした」が伝わります</li>
+              <li><strong>♡ 応援リクエスト</strong> — 番組ごとに同じ利用者IDで1回、無料で応援の気持ちを送れます。再生位置やメッセージは送りません。</li>
               <li><strong>聴き会に参加</strong> — 配信者が企画した日時に、同じ回をみんなで同時に聴けます。聴きながら絵文字でリアクションを送ることもできます</li>
             </ul>
           </section>
@@ -99,13 +98,13 @@
             <h3>配信者の方へ</h3>
             <ul class="aud-list">
               <li><strong>応援リクエストが見えるダッシュボード</strong> — リスナーから ♡ 応援リクエストが何件届いたかを確認できます</li>
-              <li><strong>簡単な本人確認</strong> — 番組の説明欄に確認コードを一時的に貼るだけで「確認済み」バッジが付きます（書類は不要）</li>
-              <li><strong>聴き会を企画</strong> — 聴いてほしい回と日時を予定するだけで、リスナーと「一緒に聴く時間」を作れます。始まったら同じ回がみんなの端末で同時に流れます</li>
+              <li><strong>番組の管理権限を確認</strong> — ご自身が発行した確認コードを番組の説明欄に一時的に掲載し、アプリで確認します。</li>
+              <li><strong>聴き会を企画</strong> — 番組の所有確認と運営者の認定を受けると、リスナーと同じ回を聴く会を開けます。</li>
             </ul>
           </section>
         </div>
         <p class="privacy-note">
-          リスナー用の機能はアカウント登録なしで使えます（データは端末の中にだけ保存されます）。
+          検索や再生に会員登録は不要です。ログインせずに聴き会への参加や無料の応援を行うと、ゲストアカウントが作られ、参加や応援の記録がサーバーに保存されます。
           音声は配信元のサーバーから直接届くため、アプリが保存・再配信することはありません。
         </p>
       </div>
@@ -130,8 +129,8 @@
           </li>
           <li>
             <figure>
-              <img class="screenshot" src="assets/screenshots/03-tip.png" alt="応援リクエストの送信画面。聴いている回の情報とともに「1:15 の瞬間に応援」のように再生位置を添えて、♡ の気持ちを送る様子">
-              <figcaption>応援 — ♡ で気持ちを送る</figcaption>
+              <img class="screenshot" src="assets/screenshots/03-tip.png" alt="以前の応援画面の例">
+              <figcaption>応援 — 旧画面の例。現在の無料リクエストには再生位置を添えません。</figcaption>
             </figure>
           </li>
         </ul>
@@ -154,8 +153,7 @@
         </aside>
 
         <p class="creator-call">
-          ポッドキャストを配信している方は、アプリの中から配信者用の画面に登録すると、
-          リスナーからの ♡ 応援リクエストを番組ごとに受け取れます（登録も無料です）。
+          配信者の方はメールアドレスと番組の所有確認を済ませると、番組ごとの応援リクエストの件数を確認できます。
         </p>
       </div>
     </section>
@@ -165,6 +163,14 @@
       <div class="wrap wrap-narrow">
         <h2>よくある質問</h2>
         <div class="faq">
+          <details>
+            <summary>アカウントを作成するには？</summary>
+            <p>対応版の「設定」→「アカウント」→「新規登録」でメールアドレスとパスワードを入力し、利用規約とプライバシーポリシーに同意して「アカウントを作成」を選びます。確認メールのリンクを開いたら、アプリで「確認状況を更新」を選んでください。登録が休止中と表示される旧版では、対応版への更新が必要です。</p>
+          </details>
+          <details>
+            <summary>アカウントやゲストの記録を削除するには？</summary>
+            <p>「設定」→「アカウント」から削除できます。アプリを使えない場合は、<a class="inline-link" href="delete-account.html">アカウントと関連データの削除</a>からご依頼ください。</p>
+          </details>
           <details>
             <summary>アプリはどこで入手できますか？</summary>
             <p>Google Play での公開に向けて準備中です。公開できたらこのページでお知らせします。</p>
@@ -198,13 +204,19 @@
   <!-- ==================== フッター ==================== -->
   <footer class="site-footer">
     <div class="wrap">
-      <p class="footer-brand">© 2026 erk-artifacts — PodTip</p>
+      <p class="footer-brand">© 2026 Erk AI Lab — PodTip</p>
       <p class="footer-note">PodTip は Google Play での公開に向けて準備中です。</p>
-      <p class="footer-note"><a href="privacy.html" style="color:#D8CCC0">プライバシーポリシー</a>　<a href="https://docs.google.com/forms/d/e/1FAIpQLSeZ3hIXp8O8VImAIhXWKQq2GS7PS_gMR2AdncaEXlw9ci13Fg/viewform" style="color:#D8CCC0">お問い合わせ</a></p>
+      <nav class="footer-note" aria-label="ご利用案内" style="display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem 1rem">
+        <a href="privacy.html" style="color:#D8CCC0">プライバシーポリシー</a>
+        <a href="terms.html" style="color:#D8CCC0">利用規約</a>
+        <a href="licenses.html" style="color:#D8CCC0">ライセンス</a>
+        <a href="delete-account.html" style="color:#D8CCC0">アカウント削除</a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSeZ3hIXp8O8VImAIhXWKQq2GS7PS_gMR2AdncaEXlw9ci13Fg/viewform" style="color:#D8CCC0">お問い合わせ</a>
+      </nav>
     </div>
   </footer>
 
-  <!-- お問い合わせ先など（js/config.js。プライバシーポリシーページが使います）を読み込んでから、動作を書いた main.js を読み込みます -->
+  <!-- サイトの設定と再生デモを読み込みます。 -->
   <script src="js/config.js"></script>
   <script src="js/main.js"></script>
 </body>
