@@ -297,7 +297,7 @@ summary::after {
 }
 details[open] summary::after { background-size: 100% 2px, 2px 0; }
 details[open] summary { color: #b63b04; padding-bottom: .64em; }
-details p, .columns p, .guest, .development { color: var(--body); line-height: 1.95; }
+details p, .columns p, .development { color: var(--body); line-height: 1.95; }
 details p + p { margin-top: .6rem; }
 details p:last-of-type { padding-bottom: 1.75rem; }
 .development {
@@ -310,13 +310,59 @@ details p:last-of-type { padding-bottom: 1.75rem; }
 }
 .development strong { flex: none; color: #a83c0a; }
 
-/* 聴き会・配信者向けの案内と FAQ */
+/* 聴き会・配信者向けの案内 */
+.community { padding-bottom: 0; }
 .columns { display: grid; grid-template-columns: repeat(3, 1fr); gap: 5%; }
 .columns > div > svg { width: 64px; height: 57px; }
 h3 { font-size: clamp(1.25rem, 1.85vw, 1.65rem); margin: .9em 0 .55em; letter-spacing: -.035em; }
-.inline, .questions p a { color: #a73b04; font-weight: 900; }
+.inline, .questions p a, .registration a { color: #a73b04; font-weight: 900; }
 .inline { width: fit-content; margin-top: 1em; gap: .4em; }
-.guest { font-size: .91rem; margin-top: 42px; padding-top: 22px; border-top: 1px solid var(--line); }
+
+/* 機能比較。スマートフォンでも3列を同時に読めるようにする。 */
+.comparison { max-width: 920px; }
+.comparison h2 { margin-bottom: .5em; }
+.comparison-intro { text-align: center; color: var(--body); font-size: 1.05rem; }
+.comparison table {
+  width: 100%;
+  table-layout: fixed;
+  border-spacing: 0;
+  margin-block: 32px 24px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  overflow: hidden;
+  background: var(--light);
+  text-align: center;
+  line-height: 1.55;
+}
+.comparison th, .comparison td { padding: .82em .6em; }
+.comparison th { font-weight: 900; }
+.comparison th:first-child { width: 44%; text-align: left; padding-left: 1.8em; }
+.comparison thead { background: var(--ink); color: var(--paper); font-size: 1.1rem; }
+.comparison thead span { display: block; color: #ebdfcc; font-size: .8em; font-weight: 500; }
+.comparison tr > * + * { border-left: 1px solid #99836638; }
+.comparison tbody tr + tr > * { border-top: 1px solid var(--line); }
+.comparison tbody + tbody tr:first-child > * { border-top: 2px solid #c7b9a7; }
+.comparison td { color: #625c54; }
+.comparison td:last-child { background: #fff0dc; color: var(--ink); font-weight: 900; }
+.comparison .yes { color: var(--ink); font-weight: 900; }
+.yes::before {
+  content: "";
+  display: inline-block;
+  width: .74em;
+  height: .41em;
+  margin: 0 .5em .23em 0;
+  border: solid #ba4208;
+  border-width: 0 0 .17em .17em;
+  transform: rotate(-45deg);
+}
+#account-notes, .registration { font-size: .94rem; color: var(--body); }
+#account-notes p { display: grid; grid-template-columns: 8em 1fr; align-items: baseline; }
+#account-notes p + p { margin-top: .6em; }
+#account-notes strong { color: var(--ink); }
+.registration { margin-top: 1.2em; padding-top: 1.2em; border-top: 1px solid var(--line); }
+.registration a { display: inline-block; }
+
+/* よくある質問 */
 .questions .wrap { max-width: 830px; }
 #download { scroll-margin-top: clamp(100px, 11vw, 150px); }
 .questions summary { font-size: clamp(1.03rem, 1.55vw, 1.25rem); }
@@ -334,12 +380,15 @@ footer .brand img { mix-blend-mode: normal; filter: none; border-radius: 24%; ma
 .footer-bottom a:hover { color: #ffaf7c; }
 small { flex: none; font: .85rem Arial,sans-serif; }
 
-@media (max-width: 1000px) {
-  .wrap { width: 89%; }
+@media (max-width: 1100px) {
   .header { min-height: 82px; font-size: .88rem; gap: 24px; }
   .brand { font-size: 1.85rem; }
   .download { padding-inline: 1.05em; }
-  .header nav { gap: 18px; }
+  .header nav { gap: clamp(14px, 6vw - 36px, 26px); }
+}
+
+@media (max-width: 1000px) {
+  .wrap { width: 89%; }
   .hero { padding-block: 30px 60px; }
   .intro { padding-bottom: 0; }
   .lead { font-size: 1.75vw; }
@@ -432,7 +481,20 @@ small { flex: none; font: .85rem Arial,sans-serif; }
   .columns > div { padding-left: 0; }
   .columns > div > svg { width: 38px; height: 36px; }
   h3 { padding: 4px 0 0 52px; margin: 0 0 16px; }
-  .guest { margin-top: 26px; }
+  .comparison { width: min(93%, 540px); }
+  .comparison h2 { font-size: min(7.1vw, 2rem); }
+  .comparison-intro, #account-notes, .registration { margin-inline: 2.7%; font-size: .9rem; }
+  .comparison-intro { text-align: left; }
+  .comparison table { font-size: clamp(.81rem, 3.6vw, .95rem); margin-block: 22px 18px; border-radius: 14px; }
+  .comparison th, .comparison td { padding: .85em .25em; }
+  .comparison th:first-child { padding-inline: .7em .4em; }
+  .comparison th:nth-child(2) { width: 24%; }
+  .comparison thead { font-size: 1.04em; }
+  .comparison thead span { font-size: .83em; }
+  .comparison tbody th, .comparison td { word-break: keep-all; }
+  .yes::before { margin-right: .35em; }
+  #account-notes p { display: block; }
+  #account-notes strong { display: block; margin-bottom: .25em; }
   .questions summary { font-size: 1rem; gap: .7em; }
   footer { padding-block: 46px 28px; }
   .footer-intro { align-items: flex-start; flex-direction: column; gap: 22px; }

@@ -40,6 +40,7 @@
       <a href="#about">使い方</a>
       <a href="#support">聴き会と応援</a>
       <a href="#creators">配信者の方へ</a>
+      <a href="#comparison">機能比較</a>
       <a href="#faq">よくある質問</a>
     </nav>
     <a class="download" href="#download" aria-label="ダウンロード方法を見る（Android・iOS）">
@@ -169,7 +170,74 @@
           <a class="inline" href="#ownership">番組の所有権を確認する方法</a>
         </div>
       </div>
-      <p class="guest">ログインせずに聴き会への参加や応援をすると、ゲストアカウントが作られ、参加や応援の記録がサーバーに保存されます。</p>
+    </section>
+
+    <section class="section wrap comparison" id="comparison" aria-labelledby="comparison-title">
+      <h2 id="comparison-title"><svg aria-hidden="true"><use href="#wave"/></svg>ゲストと登録後の違い</h2>
+      <p class="comparison-intro">再生も応援も、登録は不要です。<br>登録すると、機種変更後も聴き会の参加や応援の記録を引き継げます。</p>
+      <table aria-labelledby="comparison-title" aria-describedby="account-notes">
+        <thead>
+          <tr>
+            <th scope="col">機能</th>
+            <th scope="col">ゲスト<span>登録なし</span></th>
+            <th scope="col">登録済み<span>メール確認後</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">番組の検索・<wbr>試し聴き・再生</th>
+            <td class="yes">使える</td>
+            <td class="yes">使える</td>
+          </tr>
+          <tr>
+            <th scope="row">フォロー・<wbr>回の保存・キュー</th>
+            <td class="yes">使える</td>
+            <td class="yes">使える</td>
+          </tr>
+          <tr>
+            <th scope="row">再生速度の変更・<wbr>スリープタイマー</th>
+            <td class="yes">使える</td>
+            <td class="yes">使える</td>
+          </tr>
+          <tr>
+            <th scope="row">聴き会への参加・<wbr>リアクション</th>
+            <td class="yes">使える</td>
+            <td class="yes">使える</td>
+          </tr>
+          <tr>
+            <th scope="row">無料の<wbr>応援リクエスト</th>
+            <td class="yes">使える</td>
+            <td class="yes">使える</td>
+          </tr>
+          <tr>
+            <th scope="row">参加・応援記録を<wbr>別端末に引き継ぐ</th>
+            <td>できない</td>
+            <td class="yes">できる</td>
+          </tr>
+        </tbody>
+        <tbody>
+          <tr>
+            <th scope="row">自分の番組の<wbr>登録を申請</th>
+            <td>できない</td>
+            <td class="yes">できる</td>
+          </tr>
+          <tr>
+            <th scope="row">応援リクエストの<wbr>合計件数を確認</th>
+            <td>できない</td>
+            <td>番組の<wbr>所有確認後</td>
+          </tr>
+          <tr>
+            <th scope="row">聴き会を主催</th>
+            <td>できない</td>
+            <td>所有確認と<wbr>運営者認定後</td>
+          </tr>
+        </tbody>
+      </table>
+      <div id="account-notes">
+        <p><strong>ゲストの記録</strong>ログインせずに聴き会に参加したり応援したりすると、初回にゲストアカウントが作られ、参加や応援の記録がサーバーに保存されます。</p>
+        <p><strong>端末に残るもの</strong>フォロー、保存した回、キュー、再生履歴、再生位置は、登録後も端末間で同期されません。</p>
+      </div>
+      <p class="registration">現在のiOSベータ版では新規登録を休止しています。<a href="#registration">登録方法と記録の引き継ぎについて</a></p>
     </section>
 
     <section class="section questions" id="faq" aria-labelledby="faq-title">
@@ -183,7 +251,7 @@
           </details>
           <details>
             <summary>無料で使えますか？ 登録は必要ですか？</summary>
-            <p>検索、試し聴き、再生は無料で、登録も不要です。聴き会への参加と応援リクエストはゲストでも利用できます。応援リクエストで請求や送金は発生しません。通信料はご利用の回線の契約によります。</p>
+            <p>検索、試し聴き、再生は無料で、登録も不要です。聴き会への参加と応援リクエストはゲストでも利用できます。応援リクエストで請求や送金は発生しません。通信料はご利用の回線の契約によります。詳しくは<a href="#comparison">ゲストと登録後の機能比較</a>をご覧ください。</p>
           </details>
           <details>
             <summary>試し聴きの続きはどうやって聴けますか？</summary>
@@ -198,7 +266,7 @@
             <p>アプリの配信者向け画面で確認コードを発行します。配信元で番組全体の説明欄の末尾に、ご自身が発行したコードを貼り、更新が反映されたらアプリで確認します。確認後や期限切れの際はコードを削除してください。第三者から頼まれたコードは貼らないでください。</p>
             <p>登録済みの番組を管理できない場合や、掲載内容の訂正・削除は<a href="#contact">お問い合わせ窓口</a>からご相談ください。</p>
           </details>
-          <details>
+          <details id="registration">
             <summary>アカウントを作成するには？</summary>
             <p>現在配信中のiOSベータ版では、新規登録を休止しています。検索・試し聴き・再生は登録なしで利用できます。</p>
             <p>対応版の「設定」→「アカウント」→「新規登録」でメールアドレスとパスワードを入力し、利用規約とプライバシーポリシーに同意して「アカウントを作成」を選びます。確認メールのリンクを開いたら、アプリで「確認状況を更新」を選んでください。登録休止中と表示される場合は対応版への更新が必要です。</p>
