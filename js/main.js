@@ -39,13 +39,15 @@ for (const summary of document.querySelectorAll(".steps summary")) {
   });
 }
 
-// 番組の確認方法へのリンクでは、回答を開いた状態で移動する。
-const ownership = document.getElementById("ownership");
+// ダウンロード方法などの FAQ へ直接移動したときは、回答も開く。
 function openAnswer() {
-  if (location.hash === "#ownership") ownership.open = true;
+  const answer = document.getElementById(location.hash.slice(1));
+  if (answer?.matches(".faq-list details")) answer.open = true;
 }
 openAnswer();
 window.addEventListener("hashchange", openAnswer);
-document.querySelector('a[href="#ownership"]').addEventListener("click", () => {
-  ownership.open = true;
-});
+for (const answer of document.querySelectorAll(".faq-list details[id]")) {
+  for (const link of document.querySelectorAll(`a[href="#${answer.id}"]`)) {
+    link.addEventListener("click", () => { answer.open = true; });
+  }
+}

@@ -5,13 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#fff8eb">
   <title>PodTip（ポッドティップ）｜60秒の試し聴きで出会うポッドキャスト</title>
-  <meta name="description" content="PodTipは、ポッドキャストを聴きどころから試せるアプリです。「60秒の偶然」で気になる話を見つけて、そのまま本編へ。「この話のB面」から別の番組にも出会えます。検索・試聴・再生は登録不要。Android版をGoogle Playで配信中。">
+  <meta name="description" content="PodTipは、ポッドキャストを聴きどころから試せるアプリです。Android版はGoogle Playで、iOSベータ版はTestFlightで配信中。「60秒の偶然」で気になる話を見つけて、そのまま本編へ。検索・試聴・再生は登録不要です。">
   <link rel="canonical" href="https://erk-artifacts.github.io/podtip-website/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ja_JP">
   <meta property="og:url" content="https://erk-artifacts.github.io/podtip-website/">
   <meta property="og:title" content="PodTip｜次に聴く番組は、60秒の偶然から。">
-  <meta property="og:description" content="ポッドキャストを聴きどころから試し聴き。気に入ったら、そのまま本編へ。Android版をGoogle Playで配信中。">
+  <meta property="og:description" content="ポッドキャストを聴きどころから試し聴き。気に入ったら、そのまま本編へ。Android版はGoogle Playで、iOSベータ版はTestFlightで配信中。">
   <meta property="og:image" content="https://erk-artifacts.github.io/podtip-website/assets/feature-graphic.png">
   <meta property="og:image:alt" content="PodTip 60秒の偶然。オレンジ色のジャケットからのぞく黒いレコード">
   <meta property="og:image:width" content="1024">
@@ -42,7 +42,7 @@
       <a href="#creators">配信者の方へ</a>
       <a href="#faq">よくある質問</a>
     </nav>
-    <a class="download" href="https://play.google.com/store/apps/details?id=com.erklab.podcast&amp;hl=ja" aria-label="Google PlayでAndroid版をダウンロード">
+    <a class="download" href="#download" aria-label="ダウンロード方法を見る（Android・iOS）">
       ダウンロード
       <svg width="19" height="19" aria-hidden="true"><use href="#arrow"/></svg>
     </a>
@@ -51,17 +51,20 @@
   <main>
     <section class="hero wrap" aria-labelledby="headline">
       <div class="intro">
-        <p class="overline"><svg aria-hidden="true"><use href="#wave"/></svg>Android向けポッドキャストアプリ</p>
+        <p class="overline"><svg aria-hidden="true"><use href="#wave"/></svg>Android・iOS向けポッドキャストアプリ</p>
         <h1 id="headline">次に聴く番組は、<br><em>60秒の偶然<svg viewBox="0 0 320 16" preserveAspectRatio="none" aria-hidden="true">
           <path d="M1 11Q109 -4 256 3Q320 6 319 9Q317 12 286 10Q148 6 4 16Z"/>
         </svg></em>から。</h1>
         <p class="lead">PodTipなら、ポッドキャストの聴きどころを<br>最長60秒、登録なしで試し聴き。<br>気に入ったら、そのまま本編へ。</p>
-        <div class="actions">
+        <div class="stores">
           <a class="store" href="https://play.google.com/store/apps/details?id=com.erklab.podcast&amp;hl=ja">
             <img src="assets/google-play-ja.png" width="646" height="250" alt="Google Play で手に入れよう">
           </a>
-          <a href="#about" class="more">使い方を見る<svg width="20" height="20" aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a class="store testflight" href="https://testflight.apple.com/join/GjQgpF47">
+            <span>TestFlight</span>iOSベータ版を試す
+          </a>
         </div>
+        <a href="#about" class="more">使い方を見る<svg width="20" height="20" aria-hidden="true"><use href="#arrow"/></svg></a>
       </div>
 
       <div class="art">
@@ -173,9 +176,10 @@
       <div class="wrap">
         <h2 id="faq-title"><svg aria-hidden="true"><use href="#wave"/></svg>よくある質問</h2>
         <div class="faq-list">
-          <details>
+          <details id="download">
             <summary>どこからダウンロードできますか？</summary>
-            <p>Android版は<a href="https://play.google.com/store/apps/details?id=com.erklab.podcast&amp;hl=ja">Google Play</a>で配信中です。iPhone版はTestFlightでのテスト段階で、App Storeでの一般公開前です。</p>
+            <p><strong>Android版</strong>は<a href="https://play.google.com/store/apps/details?id=com.erklab.podcast&amp;hl=ja">Google PlayのPodTipページ</a>からインストールできます。</p>
+            <p><strong>iOS版</strong>はTestFlightでベータ版を配信中です。iPhoneに<a href="https://apps.apple.com/jp/app/testflight/id899247664">AppleのTestFlightアプリ</a>を入れ、同じ端末で<a href="https://testflight.apple.com/join/GjQgpF47">PodTipの参加ページ</a>を開いてください。「TestFlightで表示」をタップして招待を承諾し、PodTipをインストールします。</p>
           </details>
           <details>
             <summary>無料で使えますか？ 登録は必要ですか？</summary>
@@ -196,6 +200,7 @@
           </details>
           <details>
             <summary>アカウントを作成するには？</summary>
+            <p>現在配信中のiOSベータ版では、新規登録を休止しています。検索・試し聴き・再生は登録なしで利用できます。</p>
             <p>対応版の「設定」→「アカウント」→「新規登録」でメールアドレスとパスワードを入力し、利用規約とプライバシーポリシーに同意して「アカウントを作成」を選びます。確認メールのリンクを開いたら、アプリで「確認状況を更新」を選んでください。登録休止中と表示される場合は対応版への更新が必要です。</p>
             <p>ゲストから新規登録すると参加や応援の記録を引き継げます。既存のアカウントにログインすると記録は統合されず、元のゲストには戻れません。</p>
           </details>
@@ -216,9 +221,14 @@
           <a class="brand" href="#top"><img src="assets/icon.png" width="48" height="48" alt="">PodTip</a>
           <p>日本のインディーポッドキャストとリスナーが出会い、好きな番組を応援できる場所を目指して、<a href="https://github.com/erk-artifacts">Erk AI Lab</a>が個人で開発しています。</p>
         </div>
-        <a class="store" href="https://play.google.com/store/apps/details?id=com.erklab.podcast&amp;hl=ja">
-          <img src="assets/google-play-ja.png" width="646" height="250" alt="Google Play で手に入れよう">
-        </a>
+        <div class="stores">
+          <a class="store" href="https://play.google.com/store/apps/details?id=com.erklab.podcast&amp;hl=ja">
+            <img src="assets/google-play-ja.png" width="646" height="250" alt="Google Play で手に入れよう">
+          </a>
+          <a class="store testflight" href="https://testflight.apple.com/join/GjQgpF47">
+            <span>TestFlight</span>iOSベータ版を試す
+          </a>
+        </div>
       </div>
       <div class="footer-bottom">
         <small>© 2026 Erk AI Lab</small>
