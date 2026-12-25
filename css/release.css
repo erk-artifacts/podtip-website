@@ -114,3 +114,15 @@ h1 em { display: inline-block; }
   .steps summary { font-size: 1rem; }
   .status { row-gap: .2em; }
 }
+
+/* 規約やポリシーの変更前だけ出す短い案内。適用日を過ぎたら HTML の aside ごと外す。 */
+.policy-notice p {
+  margin: 0;
+  padding: .75rem 1.1rem;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--light);
+  font-size: .94rem;
+  line-height: 1.7;
+}
+.policy-notice a { color: #953004; font-weight: 700; text-decoration: underline; text-underline-offset: .22em; }
