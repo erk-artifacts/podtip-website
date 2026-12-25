@@ -1,32 +1,39 @@
 <!doctype html>
 <html lang="ja">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<link rel="alternate" hreflang="en" href="licenses-en.html">
 <title>PodTip ライセンス</title>
 <style>
-*{box-sizing:border-box}body{margin:auto;max-width:46rem;padding:2rem 1.4rem 5rem;background:#fffbf5;color:#241b16;font:1rem/1.9 system-ui,sans-serif;overflow-wrap:anywhere}
-h1,h2{line-height:1.5;text-wrap:pretty}h1{font-size:clamp(1.55rem,4vw,2rem)}h2{margin:2.2em 0 .6em;font-size:1.24rem;scroll-margin-top:1rem}
-a{color:#963608;text-underline-offset:.23em}nav{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;font-size:.94rem;border-bottom:1px solid #dccbbe;padding-bottom:1.2rem}
+*{box-sizing:border-box}body{margin:auto;max-width:46rem;padding:1.5rem clamp(1rem,5vw,2rem) 4rem;background:#fffbf5;color:#241b16;font:1rem/1.85 system-ui,sans-serif;overflow-wrap:anywhere}
+header,nav{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem 1.1rem}header{justify-content:space-between;margin-bottom:1rem}header strong{font-size:1.35rem;letter-spacing:-.045em}strong i{display:inline-block;width:4px;height:.95em;vertical-align:-.1em;background:#d54d04;border-radius:4px;box-shadow:-6px 3px 0 -1px #d54d04,6px -3px 0 -1px #d54d04;margin:0 14px 0 7px}
+h1,h2{line-height:1.45;text-wrap:pretty}h1{margin:1.15em 0 .2em;font-size:clamp(1.55rem,5vw,2.2rem)}h2{margin:2em 0 .5em;font-size:1.28rem;scroll-margin-top:1rem}
+a{color:#963608;text-underline-offset:.23em}nav{font-size:.94rem;border-bottom:1px solid #dccbbe;padding-bottom:1rem}nav span{font-weight:700}
 .item{padding-left:1.4rem;position:relative}.item:before{content:"•";position:absolute;left:0;color:#a53d0b;font-weight:bold}
 .action{display:inline-block;padding:.72rem 1.1rem;border-radius:.6rem;text-decoration:none;color:white;background:#9e3900;font-weight:650}
-a:focus-visible{outline:.2rem solid #165793;outline-offset:.3rem}small{color:#67584e}
+a:focus-visible,summary:focus-visible{outline:.2rem solid #165793;outline-offset:.3rem}small{color:#67584e}
 summary{cursor:pointer;padding:.7rem 0;color:#963608}details{border-bottom:1px solid #dccbbe}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:.9rem;line-height:1.6}
+footer{border-top:1px solid #dccbbe;margin-top:2.5rem;padding-top:1.2rem;font-size:.94rem}
 </style>
-<nav aria-label="PodTip ご利用案内"><a href="privacy.html">プライバシーポリシー</a><a href="terms.html">利用規約</a><a href="licenses.html">ライセンス</a><a href="delete-account.html">アカウント削除</a></nav>
+</head>
+<body>
+<header><strong><i aria-hidden="true"></i>PodTip</strong><a lang="en" hreflang="en" href="licenses-en.html">English</a></header>
+<nav aria-label="PodTip ご利用案内"><a href="privacy.html">プライバシーポリシー</a><a href="data-use.html">データの送信先とおすすめの仕組み</a><a href="terms.html">利用規約</a><span aria-current="page">ライセンス</span><a href="delete-account.html">アカウント削除</a></nav>
 <main>
 <h1>PodTip ライセンス</h1>
-<small>最終更新 2026年12月22日</small>
+<small>最終更新 2026年12月25日</small>
 <h2>1. このページについて</h2>
 <p>PodTip で使うソフトウェアとフォントの一覧です。アプリの「設定」→「ライセンス」またはウェブ版のこのページで名前を選ぶと、著作権表示とライセンス原文を読めます。アプリでは通信せずに開けます。</p>
-<p>アプリが直接使う部品と、その部品を通じて使う部品（間接依存）に分けています。間接依存はテスト用に書き出した JavaScript で確認した範囲です。OS 固有のライブラリやサーバー専用の部品すべてを網羅するものではありません。</p>
+<p>開発時も含む直接依存、Android・iOS 向けに書き出した JavaScript で確認した間接依存、フォントに分けています。OS 固有のライブラリやサーバー専用の部品のすべてを列挙するものではありません。</p>
 <h2>2. ソフトウェア</h2>
 <p>Firebase の原文には tslib の許諾と Protocol Buffers の BSD-3-Clause も含まれます。Expo Router には React Navigation の表記を併記しています。ライブラリの掲載は、対応するサービスや決済機能が有効であることを意味しません。</p>
 <p>standard-navigation 0.0.5 は MIT と明記されていますが、原文が同梱されていません。この一覧には、同じ開発元が後から公開した MIT の原文を補足として掲載しています。</p>
 <p><a href="https://github.com/react-navigation/standard-navigation/blob/33f3d3c976a24bad9fe32583939318bc143fa41b/LICENSE">standard-navigation の原文の出典</a></p>
 <p>アプリの直接依存（開発・ビルドにも使う部品を含みます）</p>
-<details><summary>@expo/plist 0.8.2（MIT）</summary><pre lang="en">The MIT License (MIT)
+<details><summary>@expo/plist 0.8.2 (MIT)</summary><pre lang="en">The MIT License (MIT)
 
 Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)
 
@@ -47,7 +54,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>@react-native-async-storage/async-storage 2.2.0（MIT）</summary><pre lang="en">Copyright (c) Facebook, Inc. and its affiliates.
+<details><summary>@react-native-async-storage/async-storage 2.2.0 (MIT)</summary><pre lang="en">Copyright (c) Facebook, Inc. and its affiliates.
 
 MIT License
 
@@ -70,7 +77,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>@react-native-community/slider 5.2.1（MIT）</summary><pre lang="en">MIT License
+<details><summary>@react-native-community/slider 5.2.1 (MIT)</summary><pre lang="en">MIT License
 
 Copyright (c) 2019 react-native-community
 
@@ -91,7 +98,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>@react-native-firebase/app 27.2.0（Apache-2.0）</summary><pre lang="en">Copyright (c) 2016-present Invertase Limited &amp; Contributors
+<details><summary>@react-native-firebase/app 27.2.0 (Apache-2.0)</summary><pre lang="en">Copyright (c) 2016-present Invertase Limited &amp; Contributors
 
 Apache-2.0 License
 ------------------
@@ -327,7 +334,7 @@ Apache License
    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
    See the License for the specific language governing permissions and
    limitations under the License.</pre></details>
-<details><summary>@react-native-firebase/app-check 27.2.0（Apache-2.0）</summary><pre lang="en">Copyright (c) 2016-present Invertase Limited &amp; Contributors
+<details><summary>@react-native-firebase/app-check 27.2.0 (Apache-2.0)</summary><pre lang="en">Copyright (c) 2016-present Invertase Limited &amp; Contributors
 
 Apache-2.0 License
 ------------------
@@ -563,7 +570,7 @@ Apache License
    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
    See the License for the specific language governing permissions and
    limitations under the License.</pre></details>
-<details><summary>@stripe/stripe-react-native 0.81.0（MIT）</summary><pre lang="en">MIT License
+<details><summary>@stripe/stripe-react-native 0.81.0 (MIT)</summary><pre lang="en">MIT License
 
 Copyright (c) 2020 stripe
 
@@ -584,7 +591,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>expo 58.1.4（MIT）</summary><pre lang="en">Copyright (c) 650 Industries.
+<details><summary>expo 58.1.5 (MIT)</summary><pre lang="en">Copyright (c) 650 Industries.
 Copyright (c) Facebook, Inc. and its affiliates.
 Copyright (c) Meta Platforms, Inc. and affiliates.
 Copyright 2015-present 650 Industries. All rights reserved.
@@ -617,7 +624,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>expo-asset 58.0.21（MIT）</summary><pre lang="en">The MIT License (MIT)
+<details><summary>expo-age-range 58.0.3 (MIT)</summary><pre lang="en">The MIT License (MIT)
 
 Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)
 
@@ -638,7 +645,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>expo-audio 58.0.12（MIT）</summary><pre lang="en">The MIT License (MIT)
+<details><summary>expo-asset 58.0.21 (MIT)</summary><pre lang="en">The MIT License (MIT)
 
 Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)
 
@@ -659,7 +666,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>expo-build-properties 58.0.12（MIT）</summary><pre lang="en">The MIT License (MIT)
+<details><summary>expo-audio 58.0.12 (MIT)</summary><pre lang="en">The MIT License (MIT)
 
 Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)
 
@@ -680,7 +687,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>expo-clipboard 58.0.4（MIT）</summary><pre lang="en">The MIT License (MIT)
+<details><summary>expo-build-properties 58.0.12 (MIT)</summary><pre lang="en">The MIT License (MIT)
 
 Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)
 
@@ -701,7 +708,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>expo-constants 58.0.16（MIT）</summary><pre lang="en">The MIT License (MIT)
+<details><summary>expo-clipboard 58.0.4 (MIT)</summary><pre lang="en">The MIT License (MIT)
 
 Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)
 
@@ -722,7 +729,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>expo-crypto 58.0.9（MIT）</summary><pre lang="en">The MIT License (MIT)
+<details><summary>expo-constants 58.0.16 (MIT)</summary><pre lang="en">The MIT License (MIT)
 
 Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)
 
@@ -743,7 +750,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>expo-dev-client 58.0.23（MIT）</summary><pre lang="en">The MIT License (MIT)
+<details><summary>expo-crypto 58.0.9 (MIT)</summary><pre lang="en">The MIT License (MIT)
 
 Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)
 
@@ -764,7 +771,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>expo-font 58.0.12（MIT）</summary><pre lang="en">The MIT License (MIT)
+<details><summary>expo-dev-client 58.0.23 (MIT)</summary><pre lang="en">The MIT License (MIT)
 
 Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)
 
@@ -785,7 +792,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>expo-haptics 58.0.8（MIT）</summary><pre lang="en">The MIT License (MIT)
+<details><summary>expo-font 58.0.12 (MIT)</summary><pre lang="en">The MIT License (MIT)
 
 Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)
 
@@ -806,7 +813,28 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>expo-iap 6.7.4（MIT）</summary><pre lang="en">MIT License
+<details><summary>expo-haptics 58.0.8 (MIT)</summary><pre lang="en">The MIT License (MIT)
+
+Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the &quot;Software&quot;), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</pre></details>
+<details><summary>expo-iap 6.7.4 (MIT)</summary><pre lang="en">MIT License
 
 Copyright (c) 2025 hyochan
 
@@ -827,7 +855,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>expo-image 58.0.19（MIT）</summary><pre lang="en">The MIT License (MIT)
+<details><summary>expo-image 58.0.19 (MIT)</summary><pre lang="en">The MIT License (MIT)
 
 Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)
 
@@ -848,7 +876,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>expo-linear-gradient 58.0.4（MIT）</summary><pre lang="en">Copyright © 2024 650 Industries.
+<details><summary>expo-linear-gradient 58.0.4 (MIT)</summary><pre lang="en">Copyright © 2024 650 Industries.
 
 The MIT License (MIT)
 
@@ -871,7 +899,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>expo-linking 58.0.17（MIT）</summary><pre lang="en">The MIT License (MIT)
+<details><summary>expo-linking 58.0.18 (MIT)</summary><pre lang="en">The MIT License (MIT)
 
 Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)
 
@@ -892,7 +920,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>expo-notifications 58.1.12（MIT）</summary><pre lang="en">The MIT License (MIT)
+<details><summary>expo-localization 58.0.5 (MIT)</summary><pre lang="en">The MIT License (MIT)
 
 Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)
 
@@ -913,7 +941,28 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>expo-router 58.1.1（MIT）</summary><pre lang="en">Copyright © 2024 650 Industries.
+<details><summary>expo-notifications 58.1.12 (MIT)</summary><pre lang="en">The MIT License (MIT)
+
+Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the &quot;Software&quot;), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</pre></details>
+<details><summary>expo-router 58.1.2 (MIT)</summary><pre lang="en">Copyright © 2024 650 Industries.
 Copyright © 2025 650 Industries.
 
 The MIT License (MIT)
@@ -959,7 +1008,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>expo-secure-store 58.0.4（MIT）</summary><pre lang="en">The MIT License (MIT)
+<details><summary>expo-secure-store 58.0.4 (MIT)</summary><pre lang="en">The MIT License (MIT)
 
 Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)
 
@@ -980,7 +1029,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>expo-splash-screen 58.0.15（MIT）</summary><pre lang="en">The MIT License (MIT)
+<details><summary>expo-splash-screen 58.0.16 (MIT)</summary><pre lang="en">The MIT License (MIT)
 
 Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)
 
@@ -1001,7 +1050,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>expo-status-bar 58.0.6（MIT）</summary><pre lang="en">The MIT License (MIT)
+<details><summary>expo-status-bar 58.0.6 (MIT)</summary><pre lang="en">The MIT License (MIT)
 
 Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)
 
@@ -1022,7 +1071,28 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>fast-xml-parser 5.12.1（MIT）</summary><pre lang="en">MIT License
+<details><summary>expo-system-ui 58.0.7 (MIT)</summary><pre lang="en">The MIT License (MIT)
+
+Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the &quot;Software&quot;), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</pre></details>
+<details><summary>fast-xml-parser 5.12.1 (MIT)</summary><pre lang="en">MIT License
 
 Copyright (c) 2017 Amit Kumar Gupta
 
@@ -1043,7 +1113,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>firebase 12.19.0（Apache-2.0）</summary><pre lang="en">Copyright 2020 Google LLC
+<details><summary>firebase 12.19.0 (Apache-2.0)</summary><pre lang="en">Copyright 2020 Google LLC
 
 This source code is licensed under Apache-2.0 apart from the protobuf library
 which is licensed under BSD-3-Clause, both licenses given below.
@@ -1302,7 +1372,7 @@ file: [source code root]/packages/firestore/src/protos/google/protobuf/any.proto
 // THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 // (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 // OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.</pre></details>
-<details><summary>react 19.3.0（MIT）</summary><pre lang="en">MIT License
+<details><summary>react 19.3.0 (MIT)</summary><pre lang="en">MIT License
 
 Copyright (c) Meta Platforms, Inc. and affiliates.
 
@@ -1323,7 +1393,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>react-dom 19.3.0（MIT）</summary><pre lang="en">MIT License
+<details><summary>react-dom 19.3.0 (MIT)</summary><pre lang="en">MIT License
 
 Copyright (c) Meta Platforms, Inc. and affiliates.
 
@@ -1344,7 +1414,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>react-native 0.88.2（MIT）</summary><pre lang="en">copyright 2014-2015 Gaëtan Renaudeau. MIT License.
+<details><summary>react-native 0.88.2 (MIT)</summary><pre lang="en">copyright 2014-2015 Gaëtan Renaudeau. MIT License.
 
 MIT License
 
@@ -1367,7 +1437,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>react-native-gesture-handler 3.3.0（MIT）</summary><pre lang="en">The MIT License (MIT)
+<details><summary>react-native-gesture-handler 3.3.0 (MIT)</summary><pre lang="en">The MIT License (MIT)
 
 Copyright (c) 2016 Software Mansion &lt;swmansion.com&gt;
 
@@ -1388,7 +1458,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>react-native-reanimated 4.7.1（MIT）</summary><pre lang="en">BezierEasing by Gaëtan Renaudeau 2014 - 2015 – MIT License
+<details><summary>react-native-reanimated 4.7.1 (MIT)</summary><pre lang="en">BezierEasing by Gaëtan Renaudeau 2014 - 2015 – MIT License
 
 The MIT License (MIT)
 
@@ -1411,7 +1481,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>react-native-safe-area-context 5.11.1（MIT）</summary><pre lang="en">MIT License
+<details><summary>react-native-safe-area-context 5.11.1 (MIT)</summary><pre lang="en">MIT License
 
 Copyright (c) 2019 Th3rd Wave
 
@@ -1432,7 +1502,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>react-native-screens 4.31.0（MIT）</summary><pre lang="en">The MIT License (MIT)
+<details><summary>react-native-screens 4.31.0 (MIT)</summary><pre lang="en">The MIT License (MIT)
 
 Copyright (c) 2018 Software Mansion &lt;swmansion.com&gt;
 
@@ -1453,7 +1523,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>react-native-svg 15.16.0（MIT）</summary><pre lang="en">The MIT License (MIT)
+<details><summary>react-native-svg 15.16.0 (MIT)</summary><pre lang="en">The MIT License (MIT)
 
 Copyright (c) [2015-2016] [Horcrux]
 
@@ -1474,7 +1544,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>react-native-volume-manager 2.2.0（MIT）</summary><pre lang="en">MIT License
+<details><summary>react-native-volume-manager 2.2.0 (MIT)</summary><pre lang="en">MIT License
 
 Copyright (c) 2021 Hirbod Mirjavadi
 
@@ -1495,7 +1565,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>react-native-worklets 0.13.3（MIT）</summary><pre lang="en">MIT License
+<details><summary>react-native-worklets 0.13.3 (MIT)</summary><pre lang="en">MIT License
 
 Copyright (c) 2024 nobody
 Permission is hereby granted, free of charge, to any person obtaining a copy
@@ -1515,7 +1585,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>zustand 5.0.15（MIT）</summary><pre lang="en">MIT License
+<details><summary>zustand 5.0.15 (MIT)</summary><pre lang="en">MIT License
 
 Copyright (c) 2019 Paul Henschel
 
@@ -1537,7 +1607,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
 <p>Android・iOS 向けに書き出した JavaScript から確認した間接依存</p>
-<details><summary>@babel/runtime 7.29.7（MIT）</summary><pre lang="en">MIT License
+<details><summary>@babel/runtime 7.29.7 (MIT)</summary><pre lang="en">MIT License
 
 Copyright (c) 2014-present Sebastian McKenzie and other contributors
 
@@ -1559,7 +1629,7 @@ NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
 LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
 OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.</pre></details>
-<details><summary>@expo/cli 58.1.26（MIT）</summary><pre lang="en">Copyright © 2024 650 Industries.
+<details><summary>@expo/cli 58.1.27 (MIT)</summary><pre lang="en">Copyright © 2024 650 Industries.
 Copyright © Meta Platforms, Inc. and affiliates.
 
 The MIT License (MIT)
@@ -1605,7 +1675,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>@expo/metro-runtime 58.0.19（MIT）</summary><pre lang="en">Copyright 2018-2023 the Deno authors. All rights reserved. MIT license.
+<details><summary>@expo/metro-runtime 58.0.19 (MIT)</summary><pre lang="en">Copyright 2018-2023 the Deno authors. All rights reserved. MIT license.
 Copyright © 2023 650 Industries.
 Copyright © 2024 650 Industries.
 
@@ -1630,7 +1700,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>@firebase/app 0.16.2（Apache-2.0）</summary><pre lang="en">Copyright 2019 Google LLC
+<details><summary>@firebase/app 0.16.2 (Apache-2.0)</summary><pre lang="en">Copyright 2019 Google LLC
 Copyright 2021 Google LLC
 Copyright 2023 Google LLC
 
@@ -1835,7 +1905,7 @@ Apache License
    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
    See the License for the specific language governing permissions and
    limitations under the License.</pre></details>
-<details><summary>@firebase/app-check 0.13.1（Apache-2.0）</summary><pre lang="en">Copyright 2020 Google LLC
+<details><summary>@firebase/app-check 0.13.1 (Apache-2.0)</summary><pre lang="en">Copyright 2020 Google LLC
 Copyright 2021 Google LLC
 
 Apache License
@@ -2039,7 +2109,7 @@ Apache License
    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
    See the License for the specific language governing permissions and
    limitations under the License.</pre></details>
-<details><summary>@firebase/auth 1.13.6（Apache-2.0）</summary><pre lang="en">Copyright 2017 Google LLC
+<details><summary>@firebase/auth 1.13.6 (Apache-2.0)</summary><pre lang="en">Copyright 2017 Google LLC
 Copyright 2019 Google LLC
 Copyright 2020 Google LLC
 Copyright 2020 Google LLC.
@@ -2248,7 +2318,7 @@ Apache License
    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
    See the License for the specific language governing permissions and
    limitations under the License.</pre></details>
-<details><summary>@firebase/component 0.7.5（Apache-2.0）</summary><pre lang="en">Copyright 2019 Google LLC
+<details><summary>@firebase/component 0.7.5 (Apache-2.0)</summary><pre lang="en">Copyright 2019 Google LLC
 
 Apache License
                            Version 2.0, January 2004
@@ -2451,7 +2521,7 @@ Apache License
    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
    See the License for the specific language governing permissions and
    limitations under the License.</pre></details>
-<details><summary>@firebase/firestore 4.17.2（Apache-2.0）</summary><pre lang="en">Copyright 2017 Google LLC
+<details><summary>@firebase/firestore 4.17.2 (Apache-2.0)</summary><pre lang="en">Copyright 2017 Google LLC
 Copyright 2018 Google LLC
 Copyright 2019 Google LLC
 Copyright 2020 Google LLC
@@ -2663,7 +2733,7 @@ Apache License
    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
    See the License for the specific language governing permissions and
    limitations under the License.</pre></details>
-<details><summary>@firebase/functions 0.14.0（Apache-2.0）</summary><pre lang="en">Copyright 2017 Google LLC
+<details><summary>@firebase/functions 0.14.0 (Apache-2.0)</summary><pre lang="en">Copyright 2017 Google LLC
 Copyright 2019 Google LLC
 Copyright 2020 Google LLC
 
@@ -2868,7 +2938,7 @@ Apache License
    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
    See the License for the specific language governing permissions and
    limitations under the License.</pre></details>
-<details><summary>@firebase/logger 0.5.2（Apache-2.0）</summary><pre lang="en">Copyright 2017 Google LLC
+<details><summary>@firebase/logger 0.5.2 (Apache-2.0)</summary><pre lang="en">Copyright 2017 Google LLC
 
 Apache License
                            Version 2.0, January 2004
@@ -3071,7 +3141,7 @@ Apache License
    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
    See the License for the specific language governing permissions and
    limitations under the License.</pre></details>
-<details><summary>@firebase/util 1.15.3（Apache-2.0）</summary><pre lang="en">Copyright 2017 Google LLC
+<details><summary>@firebase/util 1.15.3 (Apache-2.0)</summary><pre lang="en">Copyright 2017 Google LLC
 Copyright 2019 Google LLC
 Copyright 2020 Google LLC
 Copyright 2021 Google LLC
@@ -3279,7 +3349,7 @@ Apache License
    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
    See the License for the specific language governing permissions and
    limitations under the License.</pre></details>
-<details><summary>@firebase/webchannel-wrapper 1.0.7（Apache-2.0）</summary><pre lang="en">Copyright The Closure Library Authors.
+<details><summary>@firebase/webchannel-wrapper 1.0.7 (Apache-2.0)</summary><pre lang="en">Copyright The Closure Library Authors.
 
 Apache License
                            Version 2.0, January 2004
@@ -3482,7 +3552,7 @@ Apache License
    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
    See the License for the specific language governing permissions and
    limitations under the License.</pre></details>
-<details><summary>@nodable/entities 3.1.0（MIT）</summary><pre lang="en">MIT License
+<details><summary>@nodable/entities 3.1.0 (MIT)</summary><pre lang="en">MIT License
 
 Copyright (c) 2026 Nodable
 
@@ -3503,7 +3573,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>@radix-ui/react-compose-refs 1.1.7（MIT）</summary><pre lang="en">MIT License
+<details><summary>@radix-ui/react-compose-refs 1.1.7 (MIT)</summary><pre lang="en">MIT License
 
 Copyright (c) 2022 WorkOS
 
@@ -3524,7 +3594,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>@radix-ui/react-slot 1.5.4（MIT）</summary><pre lang="en">MIT License
+<details><summary>@radix-ui/react-slot 1.5.4 (MIT)</summary><pre lang="en">MIT License
 
 Copyright (c) 2022 WorkOS
 
@@ -3545,7 +3615,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>@radix-ui/utils 0.0.6（MIT）</summary><pre lang="en">MIT License
+<details><summary>@radix-ui/utils 0.0.6 (MIT)</summary><pre lang="en">MIT License
 
 Copyright (c) 2022 WorkOS
 
@@ -3566,7 +3636,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>@react-native/asset-utils 0.88.2（MIT）</summary><pre lang="en">MIT License
+<details><summary>@react-native/asset-utils 0.88.2 (MIT)</summary><pre lang="en">MIT License
 
 Copyright (c) Meta Platforms, Inc. and affiliates.
 
@@ -3587,7 +3657,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>@react-native/js-polyfills 0.88.2（MIT）</summary><pre lang="en">Copyright Joyent, Inc. and other Node contributors.
+<details><summary>@react-native/js-polyfills 0.88.2 (MIT)</summary><pre lang="en">Copyright Joyent, Inc. and other Node contributors.
 
 MIT License
 
@@ -3610,7 +3680,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>@react-native/normalize-colors 0.88.2（MIT）</summary><pre lang="en">MIT License
+<details><summary>@react-native/normalize-colors 0.88.2 (MIT)</summary><pre lang="en">MIT License
 
 Copyright (c) Meta Platforms, Inc. and affiliates.
 
@@ -3631,7 +3701,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>@react-native/virtualized-lists 0.88.2（MIT）</summary><pre lang="en">MIT License
+<details><summary>@react-native/virtualized-lists 0.88.2 (MIT)</summary><pre lang="en">MIT License
 
 Copyright (c) Meta Platforms, Inc. and affiliates.
 
@@ -3652,7 +3722,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>@ungap/structured-clone 1.3.3（ISC）</summary><pre lang="en">ISC License
+<details><summary>@ungap/structured-clone 1.3.3 (ISC)</summary><pre lang="en">ISC License
 
 Copyright (c) 2021, Andrea Giammarchi, @WebReflection
 
@@ -3667,7 +3737,7 @@ INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM
 LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE
 OR OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR
 PERFORMANCE OF THIS SOFTWARE.</pre></details>
-<details><summary>abort-controller 3.0.0（MIT）</summary><pre lang="en">MIT License
+<details><summary>abort-controller 3.0.0 (MIT)</summary><pre lang="en">MIT License
 
 Copyright (c) 2017 Toru Nagashima
 
@@ -3688,7 +3758,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>anynum 1.0.1（MIT）</summary><pre lang="en">MIT License
+<details><summary>anynum 1.0.1 (MIT)</summary><pre lang="en">MIT License
 
 Copyright (c) 2026 Natural Intelligence
 
@@ -3709,7 +3779,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>base64-js 1.5.1（MIT）</summary><pre lang="en">The MIT License (MIT)
+<details><summary>base64-js 1.5.1 (MIT)</summary><pre lang="en">The MIT License (MIT)
 
 Copyright (c) 2014 Jameson Little
 
@@ -3730,7 +3800,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.</pre></details>
-<details><summary>event-target-shim 5.0.1（MIT）</summary><pre lang="en">copyright 2015 Toru Nagashima. All rights reserved.
+<details><summary>event-target-shim 5.0.1 (MIT)</summary><pre lang="en">copyright 2015 Toru Nagashima. All rights reserved.
 
 The MIT License (MIT)
 
@@ -3753,7 +3823,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>expo-application 58.1.2（MIT）</summary><pre lang="en">The MIT License (MIT)
+<details><summary>expo-application 58.1.2 (MIT)</summary><pre lang="en">The MIT License (MIT)
 
 Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)
 
@@ -3774,7 +3844,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>expo-glass-effect 58.0.6（MIT）</summary><pre lang="en">Copyright © 2024 650 Industries.
+<details><summary>expo-glass-effect 58.0.6 (MIT)</summary><pre lang="en">Copyright © 2024 650 Industries.
 
 The MIT License (MIT)
 
@@ -3797,7 +3867,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>expo-modules-core 58.2.3（MIT）</summary><pre lang="en">Copyright © 2024 650 Industries.
+<details><summary>expo-modules-core 58.2.4 (MIT)</summary><pre lang="en">Copyright © 2024 650 Industries.
 
 The MIT License (MIT)
 
@@ -3820,7 +3890,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>fast-xml-builder 1.3.2（MIT）</summary><pre lang="en">MIT License
+<details><summary>fast-xml-builder 1.3.2 (MIT)</summary><pre lang="en">MIT License
 
 Copyright (c) 2026 Natural Intelligence
 
@@ -3841,7 +3911,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>flow-enums-runtime 0.0.6（MIT）</summary><pre lang="en">MIT License
+<details><summary>flow-enums-runtime 0.0.6 (MIT)</summary><pre lang="en">MIT License
 
 Copyright (c) Facebook, Inc. and its affiliates.
 
@@ -3862,13 +3932,13 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>idb 7.1.1（ISC）</summary><pre lang="en">ISC License (ISC)
+<details><summary>idb 7.1.1 (ISC)</summary><pre lang="en">ISC License (ISC)
 Copyright (c) 2016, Jake Archibald &lt;jaffathecake@gmail.com&gt;
 
 Permission to use, copy, modify, and/or distribute this software for any purpose with or without fee is hereby granted, provided that the above copyright notice and this permission notice appear in all copies.
 
 THE SOFTWARE IS PROVIDED &quot;AS IS&quot; AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.</pre></details>
-<details><summary>invariant 2.2.4（MIT）</summary><pre lang="en">MIT License
+<details><summary>invariant 2.2.4 (MIT)</summary><pre lang="en">MIT License
 
 Copyright (c) 2013-present, Facebook, Inc.
 
@@ -3889,7 +3959,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>is-unsafe 2.0.3（MIT）</summary><pre lang="en">MIT License
+<details><summary>is-unsafe 2.0.3 (MIT)</summary><pre lang="en">MIT License
 
 Copyright (c) 2026 Natural Intelligence
 
@@ -3910,7 +3980,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>memoize-one 5.2.1（MIT）</summary><pre lang="en">MIT License
+<details><summary>memoize-one 5.2.1 (MIT)</summary><pre lang="en">MIT License
 
 Copyright (c) 2019 Alexander Reardon
 
@@ -3931,7 +4001,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>nanoid 3.3.20（MIT）</summary><pre lang="en">The MIT License (MIT)
+<details><summary>nanoid 3.3.20 (MIT)</summary><pre lang="en">The MIT License (MIT)
 
 Copyright 2017 Andrey Sitnik &lt;andrey@sitnik.ru&gt;
 
@@ -3951,7 +4021,7 @@ FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
 COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
 IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
 CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.</pre></details>
-<details><summary>nullthrows 1.1.1（MIT）</summary><pre lang="en">The MIT License (MIT)
+<details><summary>nullthrows 1.1.1 (MIT)</summary><pre lang="en">The MIT License (MIT)
 Copyright (c) 2016 Andres Suarez
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the &quot;Software&quot;), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
@@ -3959,7 +4029,7 @@ Permission is hereby granted, free of charge, to any person obtaining a copy of 
 The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
 
 THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.</pre></details>
-<details><summary>path-expression-matcher 1.6.2（MIT）</summary><pre lang="en">MIT License
+<details><summary>path-expression-matcher 1.6.2 (MIT)</summary><pre lang="en">MIT License
 
 Copyright (c) 2024
 
@@ -3980,7 +4050,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>promise 8.3.0（MIT）</summary><pre lang="en">Copyright (c) 2014 Forbes Lindesay
+<details><summary>promise 8.3.0 (MIT)</summary><pre lang="en">Copyright (c) 2014 Forbes Lindesay
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the &quot;Software&quot;), to deal
@@ -3999,7 +4069,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.</pre></details>
-<details><summary>re2js 2.9.1（MIT）</summary><pre lang="en">MIT License
+<details><summary>re2js 2.9.1 (MIT)</summary><pre lang="en">MIT License
 
 Copyright (c) 2023 Oleksii Vasyliev
 
@@ -4020,7 +4090,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>react-fast-compare 3.2.4（MIT）</summary><pre lang="en">MIT License
+<details><summary>react-fast-compare 3.2.4 (MIT)</summary><pre lang="en">MIT License
 
 Copyright (c) 2018 Formidable Labs
 Copyright (c) 2017 Evgeny Poberezkin
@@ -4042,7 +4112,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>react-freeze 1.0.4（MIT）</summary><pre lang="en">The MIT License (MIT)
+<details><summary>react-freeze 1.0.4 (MIT)</summary><pre lang="en">The MIT License (MIT)
 
 Copyright (c) 2021 Software Mansion
 
@@ -4063,7 +4133,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>react-native-is-edge-to-edge 1.3.1（MIT）</summary><pre lang="en">MIT License
+<details><summary>react-native-is-edge-to-edge 1.3.1 (MIT)</summary><pre lang="en">MIT License
 
 Copyright (c) 2024 Mathieu Acthernoene
 
@@ -4084,7 +4154,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>regenerator-runtime 0.13.11（MIT）</summary><pre lang="en">MIT License
+<details><summary>regenerator-runtime 0.13.11 (MIT)</summary><pre lang="en">MIT License
 
 Copyright (c) 2014-present, Facebook, Inc.
 
@@ -4105,7 +4175,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>scheduler 0.28.0（MIT）</summary><pre lang="en">MIT License
+<details><summary>scheduler 0.28.0 (MIT)</summary><pre lang="en">MIT License
 
 Copyright (c) Meta Platforms, Inc. and affiliates.
 
@@ -4126,7 +4196,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>semver 7.8.6（ISC）</summary><pre lang="en">The ISC License
+<details><summary>semver 7.8.6 (ISC)</summary><pre lang="en">The ISC License
 
 Copyright (c) Isaac Z. Schlueter and Contributors
 
@@ -4141,7 +4211,7 @@ ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
 WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
 ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR
 IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.</pre></details>
-<details><summary>stacktrace-parser 0.1.11（MIT）</summary><pre lang="en">MIT License
+<details><summary>stacktrace-parser 0.1.11 (MIT)</summary><pre lang="en">MIT License
 
 Copyright (c) 2014-2019 Georg Tavonius
 
@@ -4162,7 +4232,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>standard-navigation 0.0.5（MIT）</summary><pre lang="en">MIT License
+<details><summary>standard-navigation 0.0.5 (MIT)</summary><pre lang="en">MIT License
 
 Copyright (c) 2026 React Navigation Contributors
 
@@ -4183,7 +4253,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>strnum 2.5.1（MIT）</summary><pre lang="en">MIT License
+<details><summary>strnum 2.5.1 (MIT)</summary><pre lang="en">MIT License
 
 Copyright (c) 2021 Natural Intelligence
 
@@ -4204,7 +4274,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>warn-once 0.1.1（MIT）</summary><pre lang="en">MIT License
+<details><summary>warn-once 0.1.1 (MIT)</summary><pre lang="en">MIT License
 
 Copyright (c) 2022 Satyajit Sahoo
 
@@ -4225,7 +4295,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>whatwg-fetch 3.6.20（MIT）</summary><pre lang="en">Copyright (c) 2014-2023 GitHub, Inc.
+<details><summary>whatwg-fetch 3.6.20 (MIT)</summary><pre lang="en">Copyright (c) 2014-2023 GitHub, Inc.
 
 Permission is hereby granted, free of charge, to any person obtaining
 a copy of this software and associated documentation files (the
@@ -4245,7 +4315,7 @@ NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
 LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
 OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.</pre></details>
-<details><summary>whatwg-url-minimum 0.2.0（MIT）</summary><pre lang="en">MIT License
+<details><summary>whatwg-url-minimum 0.2.0 (MIT)</summary><pre lang="en">MIT License
 
 Copyright (c) Phil Pluckthun,
 Copyright (c) 650 Industries, Inc. (aka Expo),
@@ -4268,7 +4338,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
-<details><summary>xml-naming 0.3.1（MIT）</summary><pre lang="en">MIT License
+<details><summary>xml-naming 0.3.1 (MIT)</summary><pre lang="en">MIT License
 
 Copyright (c) 2026 Natural Intelligence
 
@@ -4290,7 +4360,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
 <h2>3. フォント</h2>
-<details><summary>Zen Kaku Gothic New 1.002（SIL Open Font License 1.1）</summary><pre lang="en">Copyright 2022 The Zen Project Authors (https://github.com/googlefonts/zen-kakugothic)
+<details><summary>Zen Kaku Gothic New 1.002 (SIL Open Font License 1.1)</summary><pre lang="en">Copyright 2022 The Zen Project Authors (https://github.com/googlefonts/zen-kakugothic)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
@@ -4383,7 +4453,7 @@ INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
 DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.</pre></details>
-<details><summary>Share Tech Mono 1.003（SIL Open Font License 1.1）</summary><pre lang="en">Copyright (c) 2012, Carrois Type Design, Ralph du Carrois (post@carrois.com www.carrois.com), with Reserved Font Name 'Share'
+<details><summary>Share Tech Mono 1.003 (SIL Open Font License 1.1)</summary><pre lang="en">Copyright (c) 2012, Carrois Type Design, Ralph du Carrois (post@carrois.com www.carrois.com), with Reserved Font Name 'Share'
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
@@ -4478,8 +4548,10 @@ FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.</pre></details>
 <h2>4. 番組の情報・著作権・商標</h2>
 <p class="item">番組の検索・ランキングには、Apple の iTunes Search API、Lookup API やランキング用のフィードなどを使用しています。回の情報や目次は Apple の提供情報や配信元の RSS などから取得します。</p>
-<p class="item">番組の音声、アートワーク、説明文、商品画像などの権利は、それぞれの配信者や権利者に帰属します。上記ソフトウェアやフォントのライセンスは、番組や商品情報には適用されません。</p>
+<p class="item">番組の音声、画像、説明文の権利は配信者や権利者に帰属します。上記ソフトウェアやフォントのライセンスは番組には適用されません。表示の訂正や掲載停止の相談は erikansuzuki@gmail.com までご連絡ください。</p>
 <p class="item">Apple、Apple Podcasts、App Store、TestFlight は Apple Inc. の商標です。Android、Google Play は Google LLC の商標です。PodTip は Erk AI Lab が運営する独立したアプリです。</p>
 <p class="item">表記や権利についてお気付きの点があれば、利用規約第11項の窓口へ、対象の名前と該当箇所をお知らせください。</p>
 </main>
+<footer>Erk AI Lab · <a href="mailto:erikansuzuki@gmail.com">erikansuzuki@gmail.com</a></footer>
+</body>
 </html>

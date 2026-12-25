@@ -5,25 +5,29 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#fff8eb">
   <title>PodTip（ポッドティップ）｜60秒の試し聴きで出会うポッドキャスト</title>
-  <meta name="description" content="PodTipは、ポッドキャストを聴きどころから試せるアプリです。Android版はGoogle Playで、iOSベータ版はTestFlightで配信中。「60秒の偶然」で気になる話を見つけて、そのまま本編へ。検索・試聴・再生は登録不要です。">
+  <meta name="description" content="PodTipは、番組やエピソードを検索し、気になる回を登録なしで試し聴きできるポッドキャストアプリです。日本・米国の13歳以上の方向けに1.6.5を準備しています。">
   <link rel="canonical" href="https://erk-artifacts.github.io/podtip-website/">
+  <link rel="alternate" hreflang="ja" href="https://erk-artifacts.github.io/podtip-website/">
+  <link rel="alternate" hreflang="en" href="https://erk-artifacts.github.io/podtip-website/index-en.html">
+  <link rel="alternate" hreflang="x-default" href="https://erk-artifacts.github.io/podtip-website/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ja_JP">
+  <meta property="og:locale:alternate" content="en_US">
   <meta property="og:url" content="https://erk-artifacts.github.io/podtip-website/">
   <meta property="og:title" content="PodTip｜次に聴く番組は、60秒の偶然から。">
-  <meta property="og:description" content="ポッドキャストを聴きどころから試し聴き。気に入ったら、そのまま本編へ。Android版はGoogle Playで、iOSベータ版はTestFlightで配信中。">
-  <meta property="og:image" content="https://erk-artifacts.github.io/podtip-website/assets/feature-graphic.png">
-  <meta property="og:image:alt" content="PodTip 60秒の偶然。オレンジ色のジャケットからのぞく黒いレコード">
-  <meta property="og:image:width" content="1024">
-  <meta property="og:image:height" content="500">
-  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:description" content="PodTipは、番組やエピソードを検索し、気になる回を登録なしで試し聴きできるポッドキャストアプリです。日本・米国の13歳以上の方向けに1.6.5を準備しています。">
+  <meta property="og:image" content="https://erk-artifacts.github.io/podtip-website/assets/icon.png">
+  <meta property="og:image:alt" content="PodTip">
+  <meta name="twitter:card" content="summary">
   <link rel="icon" href="assets/favicon.png">
   <link rel="apple-touch-icon" href="assets/icon.png">
   <link rel="preload" href="assets/fonts/zen-black.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/release.css">
   <script defer src="js/main.js"></script>
 </head>
 <body id="top">
+  <a class="skip" href="#main">本文へ移動</a>
   <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
     <symbol id="wave" viewBox="0 0 48 32" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round">
       <path d="M3 13v6m7-11v16m7-21v26m7-19v12m7-16v20m7-15v10m7-7v4"/>
@@ -39,33 +43,25 @@
     <nav id="menu" aria-label="メインメニュー">
       <a href="#about">使い方</a>
       <a href="#support">聴き会と応援</a>
-      <a href="#creators">配信者の方へ</a>
-      <a href="#comparison">機能比較</a>
+      <a href="#comparison">アカウント</a>
       <a href="#faq">よくある質問</a>
     </nav>
-    <a class="download" href="#download" aria-label="ダウンロード方法を見る（Android・iOS）">
-      ダウンロード
-      <svg width="19" height="19" aria-hidden="true"><use href="#arrow"/></svg>
-    </a>
+    <a class="language" href="index-en.html" hreflang="en" lang="en">English</a>
   </header>
 
-  <main>
+  <main id="main">
     <section class="hero wrap" aria-labelledby="headline">
       <div class="intro">
-        <p class="overline"><svg aria-hidden="true"><use href="#wave"/></svg>Android・iOS向けポッドキャストアプリ</p>
+        <p class="overline"><svg aria-hidden="true"><use href="#wave"/></svg>iOS・Android向けポッドキャストアプリ</p>
         <h1 id="headline">次に聴く番組は、<br><em>60秒の偶然<svg viewBox="0 0 320 16" preserveAspectRatio="none" aria-hidden="true">
           <path d="M1 11Q109 -4 256 3Q320 6 319 9Q317 12 286 10Q148 6 4 16Z"/>
         </svg></em>から。</h1>
-        <p class="lead">PodTipなら、ポッドキャストの聴きどころを<br>最長60秒、登録なしで試し聴き。<br>気に入ったら、そのまま本編へ。</p>
-        <div class="stores">
-          <a class="store" href="https://play.google.com/store/apps/details?id=com.erklab.podcast&amp;hl=ja">
-            <img src="assets/google-play-ja.png" width="646" height="250" alt="Google Play で手に入れよう">
-          </a>
-          <a class="store testflight" href="https://testflight.apple.com/join/GjQgpF47">
-            <span>TestFlight</span>iOSベータ版を試す
-          </a>
+        <p class="lead">気になる回を、聴きどころから最長60秒。<br>続きを聴きたくなったら、そのまま本編へ。<br>登録なしで楽しめます。</p>
+        <div class="actions">
+          <a class="download" href="#about">使い方を見る<svg width="18" height="18" aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a class="more" href="#download">配布状況を確認<svg width="18" height="18" aria-hidden="true"><use href="#arrow"/></svg></a>
         </div>
-        <a href="#about" class="more">使い方を見る<svg width="20" height="20" aria-hidden="true"><use href="#arrow"/></svg></a>
+        <p class="status"><strong>1.6.5は公開準備中</strong><span>日本・米国向け · 13歳以上</span></p>
       </div>
 
       <div class="art">
@@ -76,8 +72,7 @@
           </div>
         </div>
         <div class="phone">
-          <img src="assets/screenshots/01-home.png" width="1260" height="2240" fetchpriority="high"
-               alt="PodTipのホーム。前回の続き、60秒の偶然、この話のB面、フォロー中の番組が並ぶ">
+          <img src="assets/screenshots/01-home.png" width="720" height="1280" fetchpriority="high" alt="PodTipのホーム。再生中の回に戻れる「続きから」と、聴ける時間を選ぶボタン">
         </div>
         <svg class="rays" viewBox="0 0 70 66" aria-hidden="true">
           <path d="M10 2Q14 -2 19 4L38 34Q39 40 33 37L9 10Q5 5 10 2M51 1Q57 -2 58 6L58 27Q56 32 52 28L47 6Q46 1 51 1M1 44Q2 39 10 42L30 52Q36 57 28 58L5 51Q-1 50 1 44"/>
@@ -92,50 +87,47 @@
     <section class="guide section" id="about" aria-labelledby="guide-title">
       <div class="wrap">
         <h2 id="guide-title"><svg aria-hidden="true"><use href="#wave"/></svg>PodTipの楽しみ方</h2>
+        <p class="caption">画面は開発中のAndroid版です。掲載画像の番組・エピソードは説明用の架空の例です。</p>
         <div class="tour">
           <div class="screens" aria-hidden="true">
-            <img src="assets/screenshots/01-home.png" width="1260" height="2240" alt="" loading="lazy">
+            <img src="assets/screenshots/01-home.png" width="720" height="1280" loading="lazy" alt="">
           </div>
           <div class="steps">
             <details name="tour" open>
-              <summary><span>01</span>60秒の偶然</summary>
-              <p>ホームの「60秒の偶然」で試し聴き。続きが気になったら「このまま本編を聴く」、別の話も試したいときは「次へ」。</p>
-              <p>「この話題が好き」を選ぶと、次もその話題が出やすくなります。</p>
+              <summary><span aria-hidden="true">01</span>60秒の偶然</summary>
+              <p>ホームの「60秒の偶然」で知らなかった番組を試せます。「このまま本編を聴く」で続きを、「次へ」で別の回を聴けます。</p>
+              <p>試し聴きは、元の音声のうち最長60秒分です。短い回は最後まで流れることがあります。</p>
               <div class="screens trial">
-                <img src="assets/screenshots/02-trial.png" width="1260" height="2240" loading="lazy" alt="江戸時代の子どもを話題にした回を14分34秒から試し聴きしている画面">
+                <img src="assets/screenshots/01-home.png" width="720" height="1280" loading="lazy" alt="ホーム画面で「60秒の偶然」から試し聴きを始められます">
               </div>
             </details>
             <details name="tour">
-              <summary><span>02</span>この話のB面</summary>
-              <p>江戸時代の子どもの話から、今度は「親は子どもと一緒にゲームをするべき？」という話へ。関連する回があるときは、別の番組でその話題が始まるところに移れます。</p>
-              <div class="screens side-b">
-                <img src="assets/screenshots/05-b-side.png" width="1260" height="2240" loading="lazy" alt="この話のB面。親子とゲームの話を別の番組の9分22秒から試し聴き">
-              </div>
-            </details>
-            <details name="tour">
-              <summary><span>03</span>気になる話題から探す</summary>
-              <p>番組名やキーワードで検索できます。何を聴くか迷ったら、科学、コメディ、歴史など、好きなカテゴリの人気番組をのぞいてみてください。</p>
+              <summary><span aria-hidden="true">02</span>番組とエピソードを探し分ける</summary>
+              <p>例えば「空」で検索。「番組」では空について語る番組を、「エピソード」では夕空や夜空を取り上げた回を探せます。</p>
+              <p>何も入力していない検索欄をタップすると、最近の検索が開きます。設定で検索・ランキングの対象地域も選べます。</p>
               <div class="screens search">
-                <img src="assets/screenshots/06-search.png" width="1260" height="2240" loading="lazy" alt="検索画面。キーワードの入力欄と、アート、小説、科学などのカテゴリ">
+                <img src="assets/screenshots/06-search.png" width="720" height="1280" loading="lazy" alt="「番組」と「エピソード」を切り替えられる検索画面">
               </div>
             </details>
             <details name="tour">
-              <summary><span>04</span>自分のペースで聴く</summary>
-              <p>前回の続きから再生したり、チャプターのある回では目次から聴きたいところに移ったりできます。再生速度は0.8倍から2倍まで。画面をロックしても再生は続きます。寝る前にはスリープタイマーも使えます。</p>
+              <summary><span aria-hidden="true">03</span>再生しながら、別の視点も探す</summary>
+              <p>再生速度は0.8倍から2倍まで。途中で止めても「続きから」で再開できます。寝る前にはスリープタイマーも使えます。</p>
+              <p>プレイヤーを下にスクロールして「関連する回を探す」を押すと、別の番組で同じ話題を扱う回を探せます。18歳以上と確認した後は自動で探します。候補があるときは「この話のB面」から試し聴きできます。</p>
               <div class="screens player">
-                <img src="assets/screenshots/03-player.png" width="1260" height="2240" loading="lazy" alt="ダークモードの再生画面。再生速度、15秒戻る、30秒進む、スリープタイマーの操作">
+                <img src="assets/screenshots/03-player.png" width="720" height="1280" loading="lazy" alt="再生位置、再生速度、スリープタイマーを操作できるプレイヤー">
               </div>
             </details>
             <details name="tour">
-              <summary><span>05</span>好きな番組をライブラリに</summary>
-              <p>番組をフォローすると、ライブラリに新着の回が並びます。あとで聴きたい回は保存して、続けて聴きたい回はキューに好きな順番で並べられます。</p>
+              <summary><span aria-hidden="true">04</span>聴きたい順に並べる</summary>
+              <p>フォローした番組の新着はライブラリにまとまります。気になる回は保存しておき、次に聴く回はキューに追加します。</p>
+              <p>連続再生では、キューに入れた回を順に聴けます。18歳以上と確認した方は、キューが空になったときに同じ番組の古い回へ進む設定や、カテゴリの試し聴きの自動送りを個別に選べます。</p>
               <div class="screens library">
-                <img src="assets/screenshots/08-library.png" width="1260" height="2240" loading="lazy" alt="ライブラリ。フォロー中の番組、保存済みの回、最新のエピソード、再生済みの回">
+                <img src="assets/screenshots/08-library.png" width="720" height="1280" loading="lazy" alt="フォロー中の番組や保存したエピソードを開けるライブラリ">
               </div>
             </details>
           </div>
         </div>
-        <p class="development"><strong>開発中の機能</strong><span>空き時間に合う長さの回を選べる「今、何分聴ける？」と、まだ聴いたことのない番組を話題の回から探せる「隠れた名作」を開発しています。</span></p>
+        <p class="development"><strong>今、何分聴ける？</strong><span>ホームで5分・10分・15分・30分・60分から選ぶと、長さに合う回が並びます。10分なら5分1秒から10分まで。通勤時間や休憩に合わせて選べます。</span></p>
       </div>
     </section>
 
@@ -148,8 +140,8 @@
             <rect x="3" y="32" width="19" height="27" rx="7"/><rect x="50" y="32" width="19" height="27" rx="7"/>
             <use href="#wave" x="24" y="32" width="24" height="22" color="var(--orange)"/>
           </svg>
-          <h3>聴き会で一緒に楽しむ</h3>
-          <p>配信者が開く「聴き会」では、決まった時刻にみんなで同じ回を聴きます。思わず笑ったり、うなずいたりしたら、絵文字でリアクションを送れます。</p>
+          <h3>一緒に聴く</h3>
+          <p>決まった時刻に同じ回を一緒に聴けます。参加人数やリアクションはほかの人にも見えます。アプリを開いていると自動で再生が始まることがあります。18歳以上と確認した方は、会ごとに開始5分前のお知らせを設定できます。</p>
         </div>
         <div>
           <svg viewBox="0 0 72 64" aria-hidden="true">
@@ -157,7 +149,7 @@
             <use href="#wave" x="19" y="17" width="32" height="24" color="var(--orange)"/>
           </svg>
           <h3>好きな番組を応援する</h3>
-          <p>再生画面の「応援」から、同じ利用者IDで番組ごとに1回、無料の応援リクエストを送れます。再生位置やメッセージは送りません。投げ銭の決済は停止中です。</p>
+          <p>1.6.5では、同じ利用者IDで番組ごとに1回、無料の応援リクエストを送れます。確認済みの配信者に伝わるのは合計件数です。請求や送金はありません。</p>
         </div>
         <div id="creators">
           <svg viewBox="0 0 72 64" aria-hidden="true">
@@ -166,78 +158,56 @@
             <path d="M24 15h9m-9 7h9m6-7h9m-9 7h9" stroke="var(--orange)" stroke-width="3"/>
           </svg>
           <h3>配信者の方へ</h3>
-          <p>メールアドレスと番組の所有権を確認すると、対応版で応援リクエストの合計件数を見られます。さらに運営者の認定を受けると、聴き会を開けます。</p>
-          <a class="inline" href="#ownership">番組の所有権を確認する方法</a>
+          <p>メールアドレスと番組の管理権限を確認し、投稿ルールに同意すると、試してほしい聴きどころを指定できます。聴き会の主催には運営者の認定も必要です。</p>
+          <a class="inline" href="#ownership">番組の管理権限を確認する方法</a>
         </div>
       </div>
     </section>
 
     <section class="section wrap comparison" id="comparison" aria-labelledby="comparison-title">
       <h2 id="comparison-title"><svg aria-hidden="true"><use href="#wave"/></svg>ゲストと登録後の違い</h2>
-      <p class="comparison-intro">再生も応援も、登録は不要です。<br>登録すると、機種変更後も聴き会の参加や応援の記録を引き継げます。</p>
+      <p class="comparison-intro">1.6.5での利用条件です。登録後に聴き会や無料応援、配信者機能を使うにはメールアドレスの確認が必要です。</p>
+      <p class="registration"><strong>対象は13歳以上です。</strong> 登録・無料応援・聴き会の参加や主催・番組の登録や投稿の前に、<a href="terms.html">利用規約</a>と<a href="privacy.html">プライバシーポリシー</a>を確認し、同意してください。13〜17歳の方は保護者と一緒に読み、保護者の同意も得てください。</p>
       <table aria-labelledby="comparison-title" aria-describedby="account-notes">
         <thead>
           <tr>
-            <th scope="col">機能</th>
-            <th scope="col">ゲスト<span>登録なし</span></th>
-            <th scope="col">登録済み<span>メール確認後</span></th>
+            <th scope="col">使える機能</th>
+            <th scope="col">ゲスト</th>
+            <th scope="col">登録後</th>
           </tr>
         </thead>
         <tbody>
           <tr>
-            <th scope="row">番組の検索・<wbr>試し聴き・再生</th>
+            <th scope="row">検索・試聴・本編再生</th>
             <td class="yes">使える</td>
             <td class="yes">使える</td>
           </tr>
           <tr>
-            <th scope="row">フォロー・<wbr>回の保存・キュー</th>
+            <th scope="row">フォロー・保存・キュー</th>
+            <td>この端末</td>
+            <td>この端末</td>
+          </tr>
+          <tr>
+            <th scope="row">聴き会に参加・無料で応援</th>
             <td class="yes">使える</td>
             <td class="yes">使える</td>
           </tr>
           <tr>
-            <th scope="row">再生速度の変更・<wbr>スリープタイマー</th>
-            <td class="yes">使える</td>
-            <td class="yes">使える</td>
-          </tr>
-          <tr>
-            <th scope="row">聴き会への参加・<wbr>リアクション</th>
-            <td class="yes">使える</td>
-            <td class="yes">使える</td>
-          </tr>
-          <tr>
-            <th scope="row">無料の<wbr>応援リクエスト</th>
-            <td class="yes">使える</td>
-            <td class="yes">使える</td>
-          </tr>
-          <tr>
-            <th scope="row">参加・応援記録を<wbr>別端末に引き継ぐ</th>
-            <td>できない</td>
-            <td class="yes">できる</td>
-          </tr>
-        </tbody>
-        <tbody>
-          <tr>
-            <th scope="row">自分の番組の<wbr>登録を申請</th>
+            <th scope="row">参加・応援の記録を別端末で確認</th>
             <td>できない</td>
             <td class="yes">できる</td>
           </tr>
           <tr>
-            <th scope="row">応援リクエストの<wbr>合計件数を確認</th>
+            <th scope="row">番組の管理を申請</th>
             <td>できない</td>
-            <td>番組の<wbr>所有確認後</td>
-          </tr>
-          <tr>
-            <th scope="row">聴き会を主催</th>
-            <td>できない</td>
-            <td>所有確認と<wbr>運営者認定後</td>
+            <td class="yes">できる</td>
           </tr>
         </tbody>
       </table>
       <div id="account-notes">
-        <p><strong>ゲストの記録</strong>ログインせずに聴き会に参加したり応援したりすると、初回にゲストアカウントが作られ、参加や応援の記録がサーバーに保存されます。</p>
-        <p><strong>端末に残るもの</strong>フォロー、保存した回、キュー、再生履歴、再生位置は、登録後も端末間で同期されません。</p>
+        <p><strong>ゲストの記録</strong><span>初めて聴き会への参加や応援の送信を操作すると、メール不要のゲストアカウントが作られます。操作に失敗してもアカウントが残る場合があります。</span></p>
+        <p><strong>引き継ぎ</strong><span>ゲストから新規登録すると同じ利用者IDを引き継げます。既存のアカウントにログインすると、記録は統合されず元のゲストには戻れません。不要なゲストデータは切り替え前に削除してください。</span></p>
       </div>
-      <p class="registration">現在のiOSベータ版では新規登録を休止しています。<a href="#registration">登録方法と記録の引き継ぎについて</a></p>
     </section>
 
     <section class="section questions" id="faq" aria-labelledby="faq-title">
@@ -245,39 +215,58 @@
         <h2 id="faq-title"><svg aria-hidden="true"><use href="#wave"/></svg>よくある質問</h2>
         <div class="faq-list">
           <details id="download">
-            <summary>どこからダウンロードできますか？</summary>
-            <p><strong>Android版</strong>は<a href="https://play.google.com/store/apps/details?id=com.erklab.podcast&amp;hl=ja">Google PlayのPodTipページ</a>からインストールできます。</p>
-            <p><strong>iOS版</strong>はTestFlightでベータ版を配信中です。iPhoneに<a href="https://apps.apple.com/jp/app/testflight/id899247664">AppleのTestFlightアプリ</a>を入れ、同じ端末で<a href="https://testflight.apple.com/join/GjQgpF47">PodTipの参加ページ</a>を開いてください。「TestFlightで表示」をタップして招待を承諾し、PodTipをインストールします。</p>
+            <summary>1.6.5はどこから入手できますか？</summary>
+            <p>1.6.5は公開準備中です。ストアの審査にはまだ提出していません。テスト配布や一般公開もこれからです。このページでは1.6.5の機能と画面を紹介しています。</p>
+            <p><a href="https://play.google.com/store/apps/details?id=com.erklab.podcast&amp;hl=ja">Google Playの掲載ページ</a>と<a href="https://testflight.apple.com/join/GjQgpF47">iOSのTestFlight参加ページ</a>は旧版の案内です。機能は版や地域によって異なります。旧版からは無料の応援リクエストを送れません。</p>
           </details>
-          <details>
-            <summary>無料で使えますか？ 登録は必要ですか？</summary>
-            <p>検索、試し聴き、再生は無料で、登録も不要です。聴き会への参加と応援リクエストはゲストでも利用できます。応援リクエストで請求や送金は発生しません。通信料はご利用の回線の契約によります。詳しくは<a href="#comparison">ゲストと登録後の機能比較</a>をご覧ください。</p>
+          <details id="cost">
+            <summary>料金や通信料はかかりますか？</summary>
+            <p>番組の検索、試し聴き、再生は無料です。有料の応援や商品の紹介・購入機能は停止しています。</p>
+            <p>音声は配信元から直接ストリーミングします。「保存」で残るのは回の情報です。再生にはインターネット接続が必要で、ご契約に応じて通信料がかかります。</p>
           </details>
-          <details>
-            <summary>試し聴きの続きはどうやって聴けますか？</summary>
-            <p>試し聴き中に「このまま本編を聴く」を選べます。60秒で自動的に本編へ進むか、いったん止まるかはアプリのバージョンによって異なります。止まったら「続きから本編を聴く」を、冒頭から聴きたいときは「最初から」を選んでください。</p>
+          <details id="preview">
+            <summary>試し聴きの画面を閉じるとどうなりますか？</summary>
+            <p>画面を小さくするとミニプレイヤーで試し聴きが続きます。「×」で終了できます。もう少し聴きたいときは、試し聴きから本編に切り替えられます。</p>
           </details>
-          <details>
-            <summary>保存した回はオフラインで聴けますか？</summary>
-            <p>再生にはインターネット接続が必要です。「保存」でライブラリに追加されるのは回の情報です。音声は配信元から直接ストリーミングします。フォローや再生履歴は端末ごとに保存されます。</p>
-          </details>
-          <details id="ownership">
-            <summary>配信者が番組の所有権を確認するには？</summary>
-            <p>アプリの配信者向け画面で確認コードを発行します。配信元で番組全体の説明欄の末尾に、ご自身が発行したコードを貼り、更新が反映されたらアプリで確認します。確認後や期限切れの際はコードを削除してください。第三者から頼まれたコードは貼らないでください。</p>
-            <p>登録済みの番組を管理できない場合や、掲載内容の訂正・削除は<a href="#contact">お問い合わせ窓口</a>からご相談ください。</p>
+          <details id="explicit">
+            <summary>成人向けの番組は表示されますか？</summary>
+            <p>成人向けに指定された番組や回は初期状態では非表示です。18歳以上の方が設定で許可すると、その利用中だけ表示されます。アプリの終了やアカウントの切り替えで非表示に戻ります。</p>
+            <p>許可しても、指定のある番組や回は試し聴きや聴き会の自動再生から除きます。配信元の指定がない、または不正確な場合は、内容を完全には判別できません。</p>
           </details>
           <details id="registration">
-            <summary>アカウントを作成するには？</summary>
-            <p>現在配信中のiOSベータ版では、新規登録を休止しています。検索・試し聴き・再生は登録なしで利用できます。</p>
-            <p>対応版の「設定」→「アカウント」→「新規登録」でメールアドレスとパスワードを入力し、利用規約とプライバシーポリシーに同意して「アカウントを作成」を選びます。確認メールのリンクを開いたら、アプリで「確認状況を更新」を選んでください。登録休止中と表示される場合は対応版への更新が必要です。</p>
-            <p>ゲストから新規登録すると参加や応援の記録を引き継げます。既存のアカウントにログインすると記録は統合されず、元のゲストには戻れません。</p>
+            <summary>どうやって登録しますか？</summary>
+            <p>対応版の「設定」→「アカウント」→「新規登録」でメールアドレスとパスワードを入力します。利用規約とプライバシーポリシーを確認し、同意して「アカウントを作成」を選びます。確認メールのリンクを開き、アプリで「確認状況を更新」を押してください。</p>
+            <p>地域によってはストアでの年齢区分や保護者の承認も確認します。確認できない場合や同意が撤回された場合は利用を制限することがあります。</p>
           </details>
-          <details>
-            <summary>退会やゲストデータの削除方法は？</summary>
-            <p>「設定」→「アカウント」で「アカウントを削除」または「ゲストデータを削除」を選んでください。アプリを使えない場合は、<a href="delete-account.html">アカウントと関連データの削除</a>からご依頼ください。</p>
+          <details id="ownership">
+            <summary>自分の番組を登録するには？</summary>
+            <p>メールアドレスを確認したアカウントで、配信者向け画面から番組のRSSのURLを入力します。自分で発行した確認コードだけを、配信元で番組全体の説明欄に貼り、アプリで照合します。</p>
+            <p>コードは公開されます。他人に頼まれたコードは貼らず、確認後や期限切れの際は削除してください。管理権限の確認は著作権の帰属を証明するものではありません。</p>
+          </details>
+          <details id="privacy">
+            <summary>どの情報が端末やサーバーに残りますか？</summary>
+            <p>フォロー、保存した回、キュー、再生履歴や再生位置は端末ごとに残ります。聴き会への参加やリアクション、応援の記録はサーバーに保存します。</p>
+            <p>登録前でも、検索語や対象地域はAppleに、番組情報や音声の取得に必要な情報は配信元などに送られます。聴き会や関連する回の照会などにはGoogleのFirebaseを利用します。詳しくは<a href="data-use.html">データの送信先とおすすめの仕組み</a>と<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+          </details>
+          <details id="deletion">
+            <summary>退会や履歴の削除はどこでできますか？</summary>
+            <p>「設定」→「アカウント」で「アカウントを削除」または「ゲストデータを削除」を選びます。受付情報を保存できた場合は、手続きした端末で最長24時間、関連データの消去状況を確認できます。ログアウトやアプリの削除だけでは退会になりません。アプリを開けない方は<a href="delete-account.html">アカウントと関連データの削除</a>をご覧ください。</p>
+            <p>ログアウトや退会後も端末の履歴が残ります。「設定」→「検索・再生履歴を消す」で消去できます。フォロー、保存した回、キュー、好きな話題は残ります。</p>
+          </details>
+          <details id="report">
+            <summary>困った投稿や番組の掲載を相談できますか？</summary>
+            <p>聴きどころや聴き会のメニューから、投稿や配信者を選んで理由を付けて通報できます。投稿を隠すほか、番組単位のブロックや、同じ配信者のほかの番組を含む投稿のブロックもできます。追加のご連絡にはメールをご利用ください。</p>
+            <p>番組の訂正や掲載停止、管理権限、保護者の同意の撤回は<a href="#contact">お問い合わせ窓口</a>で受け付けます。通報は原則24時間以内に一次確認します。</p>
           </details>
         </div>
-        <a class="inline" id="contact" href="https://docs.google.com/forms/d/e/1FAIpQLSeZ3hIXp8O8VImAIhXWKQq2GS7PS_gMR2AdncaEXlw9ci13Fg/viewform">お問い合わせフォーム<svg width="18" height="18" aria-hidden="true"><use href="#arrow"/></svg></a>
+        <section id="contact" aria-labelledby="contact-title">
+          <h3 id="contact-title">お問い合わせ</h3>
+          <p>Erk AI Lab が日本語・英語で受け付けます。番組についてのご相談には、番組名や該当する回、状況をお書きください。パスワードや確認コードは送らないでください。</p>
+          <div class="contact-links">
+            <a class="inline" href="mailto:erikansuzuki@gmail.com">erikansuzuki@gmail.com</a>
+            <a class="inline" href="https://docs.google.com/forms/d/e/1FAIpQLSeZ3hIXp8O8VImAIhXWKQq2GS7PS_gMR2AdncaEXlw9ci13Fg/viewform">お問い合わせフォーム<svg width="18" height="18" aria-hidden="true"><use href="#arrow"/></svg></a>
+          </div>
+        </section>
       </div>
     </section>
   </main>
@@ -287,25 +276,19 @@
       <div class="footer-intro">
         <div>
           <a class="brand" href="#top"><img src="assets/icon.png" width="48" height="48" alt="">PodTip</a>
-          <p>日本のインディーポッドキャストとリスナーが出会い、好きな番組を応援できる場所を目指して、<a href="https://github.com/erk-artifacts">Erk AI Lab</a>が個人で開発しています。</p>
+          <p>PodTipは、Erk AI Lab が開発・運営するポッドキャストアプリです。</p>
         </div>
-        <div class="stores">
-          <a class="store" href="https://play.google.com/store/apps/details?id=com.erklab.podcast&amp;hl=ja">
-            <img src="assets/google-play-ja.png" width="646" height="250" alt="Google Play で手に入れよう">
-          </a>
-          <a class="store testflight" href="https://testflight.apple.com/join/GjQgpF47">
-            <span>TestFlight</span>iOSベータ版を試す
-          </a>
-        </div>
+        <a class="language" href="index-en.html" hreflang="en" lang="en">English</a>
       </div>
       <div class="footer-bottom">
         <small>© 2026 Erk AI Lab</small>
         <nav aria-label="ご利用案内">
           <a href="privacy.html">プライバシーポリシー</a>
+          <a href="data-use.html">データの送信先とおすすめの仕組み</a>
           <a href="terms.html">利用規約</a>
           <a href="licenses.html">ライセンス</a>
           <a href="delete-account.html">アカウント削除</a>
-          <a href="https://docs.google.com/forms/d/e/1FAIpQLSeZ3hIXp8O8VImAIhXWKQq2GS7PS_gMR2AdncaEXlw9ci13Fg/viewform">お問い合わせ</a>
+          <a href="#contact">お問い合わせ</a>
         </nav>
       </div>
     </div>
