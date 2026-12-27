@@ -24,10 +24,19 @@ footer{border-top:1px solid #dccbbe;margin-top:2.5rem;padding-top:1.2rem;font-si
 <nav aria-label="PodTip policies"><a href="index-en.html">Home</a><a href="privacy-en.html">Privacy Policy</a><a href="data-use-en.html">Where data goes and how suggestions work</a><a href="terms-en.html">Terms of Use</a><a href="licenses-en.html">Licenses</a><a href="delete-account-en.html">Delete account</a></nav>
 <main>
 <h1>Changes to our Privacy Policy</h1>
-<small>Posted December 25, 2026 · Updated December 25, 2026</small>
+<small>Posted December 25, 2026 · Updated December 27, 2026</small>
 <p>We’re updating the PodTip Privacy Policy on January 12, 2027. Our Terms of Use aren’t changing.</p>
+<section id="internal-test">
+<h2>Before you use the internal test build</h2>
+<p>This notice covers TestFlight build 9 and Google Play internal test version code 20.</p>
+<p>The internal test build of PodTip 1.6.5 makes the requests below starting the first time you open it. The updated Privacy Policy takes effect for the public on January 12, 2027. Until then, please read this notice alongside the current policy.</p>
+<p>To keep withdrawn shows out of the app and prevent playback, PodTip fetches a list of show IDs from Google’s Firebase at startup and during use. Google receives connection details such as your IP address. Requests may include authentication information if you’re signed in. This check does not send your searches or the shows you play. Each update replaces the list on your device. If updates fail, the last list stays until you clear the app’s data.</p>
+<p>For requests such as checking listening party attendance or sending reports, our Google Cloud servers log IP addresses, dates and times, device or app type, and request outcomes and durations. We keep these logs for 30 days to investigate faults and abuse, even if you delete your account.</p>
+<p>We back up Firestore records, including show registrations and listening party data, daily. We keep each backup for 7 days. Records you’ve deleted may remain in those backups until they expire.</p>
+<p><a href="privacy-en.html">Read the current Privacy Policy</a></p>
+</section>
 <h2>What we’re adding</h2>
-<p>We want to avoid showing or playing shows that have been withdrawn, for example at a rights holder’s request. To do this, the next version of the app will read a list of withdrawn show IDs from Google’s Firebase at startup and while you use the app. It will store the list on your device.</p>
+<p>We want to avoid showing or playing shows that have been withdrawn, for example at a rights holder’s request. To do this, the next public version of the app will read a list of withdrawn show IDs from Google’s Firebase at startup and while you use the app. It will store the list on your device.</p>
 <p>This check doesn’t send the shows you search for or play. As with other requests to Firebase, Google receives connection details such as your IP address. If you’re signed in, the request may also include authentication details.</p>
 <h2>Server logs</h2>
 <p>Our Google Cloud servers automatically log IP addresses, dates and times, device or app type, and the result and duration of requests, such as checking listening party participant counts or sending a report. We use these logs to investigate faults and abuse, and keep them for 30 days. They don’t include your user ID, searches or the shows you play.</p>
@@ -38,8 +47,8 @@ footer{border-top:1px solid #dccbbe;margin-top:2.5rem;padding-top:1.2rem;font-si
 <p class="item">Category lists come from searches for related words. They aren’t in order of popularity.</p>
 <p class="item">If an episode has no chapters or timestamps from the publisher, previews start at the beginning.</p>
 <h2>Who this affects</h2>
-<p>The withdrawn show check and the data guide updates apply from the next version we release. The version you have now will work as before. You don’t need to do anything.</p>
-<p>The <a href="privacy-en.html">current Privacy Policy</a> applies through January 11, 2027.</p>
+<p>The next public version will introduce the withdrawn show check. The internal test builds listed above use it earlier.</p>
+<p>The <a href="privacy-en.html">current Privacy Policy</a> applies through January 11, 2027. If you use the internal test build, please also read the notice above.</p>
 <p>Questions? Email <a href="mailto:erikansuzuki@gmail.com">erikansuzuki@gmail.com</a>.</p>
 </main>
 <footer>Erk AI Lab · <a href="mailto:erikansuzuki@gmail.com">erikansuzuki@gmail.com</a></footer>
