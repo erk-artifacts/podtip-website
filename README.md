@@ -4,9 +4,9 @@
 
 ## 紹介ページ
 
-- `index.html` に紹介文、FAQ、Google Play・TestFlight・お問い合わせフォームへのリンク、SNS でシェアしたときの表示内容があります。リンクは JavaScript を無効にしても使えます。配布先を変えるときは、冒頭・FAQ・フッターの3か所を更新してください。
+- `index.html`（日本語）と `index-en.html`（英語）に紹介文、FAQ、Google Play・TestFlight・お問い合わせフォームへのリンク、SNS でシェアしたときの表示内容があります。リンクは JavaScript を無効にしても使えます。配布先を変えるときは、両言語の冒頭・FAQ・フッターの3か所を更新してください。次のバージョンの公開準備中も、配布先のボタンは残し、冒頭のボタンの下と FAQ で公開状況を案内します。
 - `css/style.css` に配色、レイアウト、レコードの装飾があります。`js/main.js` はスマートフォンのメニューと、使い方や FAQ を開くときの位置を調整します。
-- 画像はアプリの開発リポジトリの `store-assets/` と `assets/favicon.png` を使用しています。`assets/screenshots/` の番号は掲載用の画像と共通です。画面を差し替えるときは代替テキストも更新します。入手用のバッジは [Google Play の公式素材](https://play.google.com/intl/ja/badges/static/images/badges/ja_badge_web_generic.png)です。
+- 画像はアプリの開発リポジトリの `store-assets/` と `assets/favicon.png` を使用しています。`assets/screenshots/` の番号は掲載用の画像と共通です。画面を差し替えるときは代替テキストも更新します。Google Play のバッジには公式素材（[日本語](https://play.google.com/intl/ja/badges/static/images/badges/ja_badge_web_generic.png)・[英語](https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png)）を使用しています。
 - `assets/fonts/` はアプリと同じ Zen Kaku Gothic New の Medium と Black を、紹介ページで使用する文字に絞って WOFF2 にしたものです。新しい文字には端末のフォントが使われます。著作権表示と SIL Open Font License 1.1 は [ライセンス](licenses.html) に収録しています。
 
 ## 更新と公開

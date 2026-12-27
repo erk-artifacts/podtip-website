@@ -126,7 +126,7 @@ h1 em svg { position: absolute; width: 102%; height: .23em; left: -1%; bottom: -
   width: min(100%, clamp(320px, 31.2vw, 418px));
   container-type: inline-size;
 }
-.store { display: block; flex: 1; min-width: 0; }
+.store { display: block; flex: 1 1 50%; min-width: 0; }
 .store img { width: 100%; }
 .testflight {
   display: grid;
