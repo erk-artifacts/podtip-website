@@ -24,7 +24,7 @@ footer{border-top:1px solid #dccbbe;margin-top:2.5rem;padding-top:1.2rem;font-si
 <nav aria-label="PodTip policies"><a href="privacy-en.html">Privacy Policy</a><span aria-current="page">Where data goes and how suggestions work</span><a href="terms-en.html">Terms of Use</a><a href="licenses-en.html">Licenses</a><a href="delete-account-en.html">Delete account</a></nav>
 <main>
 <h1>PodTip Where data goes and how suggestions work</h1>
-<small>Last updated December 27, 2026</small>
+<small>Last updated January 1, 2027 to explain library sync</small>
 <p>This guide covers PodTip 1.6.5. Earlier versions may use different charts or preview starting points. Read the <a href="notice-2027-01-12-en.html">notice about the Terms of Use and Privacy Policy changes effective January 12, 2027</a>.</p>
 <details><summary>Browse by topic</summary><ol><li><a href="#part-0">Before you sign up</a></li>
 <li><a href="#part-1">If you’re 13 to 17</a></li>
@@ -46,6 +46,7 @@ footer{border-top:1px solid #dccbbe;margin-top:2.5rem;padding-top:1.2rem;font-si
 <li><a href="#part-17">How long interests count</a></li>
 <li><a href="#part-18">What plays next</a></li>
 <li><a href="#part-19">What stays on your device</a></li>
+<li><a href="#library-sync">Optional library sync</a></li>
 <li><a href="#part-20">Clearing history</a></li>
 <li><a href="#part-21">Accounts and guests</a></li>
 <li><a href="#part-22">Free support and listening parties</a></li>
@@ -90,7 +91,8 @@ footer{border-top:1px solid #dccbbe;margin-top:2.5rem;padding-top:1.2rem;font-si
 <h2 id="part-14">How The Flip Side works</h2>
 <p>We favor close topics from other shows. Distinctive names carry the most weight among matching words, followed by matches in both titles and in the notes. A shared subcategory counts more than a broad category. Language helps in a close match. The server currently matches words in public episode information, drawing on shows from Japan’s top 50. It does not use your personal listening history to make these matches.</p>
 <h2 id="part-15">Personalized suggestions</h2>
-<p>If you’re 18 or older, you can turn on “Personalize suggestions” in Settings. Each show you follow gets one vote. We alternate shows from up to two leading genres. To find candidates, we may send Apple the genre IDs or names. We do not send your list of followed shows. Search results can also supply candidates for previews and The Flip Side. Hidden Gems leaves out shows you’ve played or previewed.</p>
+<p>If you’re 18 or older, you can turn on “Personalize suggestions” in Settings. Each show you follow gets one vote. We alternate shows from up to two leading genres. To find candidates, we may send Apple the genre IDs or names. We don’t send Apple your list of followed shows to find suggestions. Search results can also supply candidates for previews and The Flip Side. Hidden Gems leaves out shows you’ve played or previewed.</p>
+<p>If you turn on personalized suggestions, the device also uses follows, liked topics and listening history restored through sync.</p>
 <h2 id="part-16">How your preferences affect the order</h2>
 <p>With personalization on, previews favor episodes you haven’t sampled, then shows you haven’t played or followed. Liked topics get a smaller boost. The Flip Side gives lower priority to episodes you’ve finished or seen there in the last 24 hours. A preference alone can’t make an unrelated episode qualify.</p>
 <h2 id="part-17">How long interests count</h2>
@@ -98,9 +100,14 @@ footer{border-top:1px solid #dccbbe;margin-top:2.5rem;padding-top:1.2rem;font-si
 <h2 id="part-18">What plays next</h2>
 <p>Autoplay plays episodes in your queue in order. If you’re 18 or older, you can choose to play older episodes of the same show when the queue is empty. You can separately enable auto-advance for 60-Second Surprise and category shuffle previews. Both settings and personalized suggestions turn off when you quit the app or switch accounts.</p>
 <h2 id="part-19">What stays on your device</h2>
-<p>We keep up to 10 recent searches and items opened from search per list, and up to 50 listening history entries. Your device also keeps playback positions, follows, saved episodes, your queue, liked topics and settings such as language. Others using this device may see them after you sign out or delete your account.</p>
+<p>We keep up to 10 recent searches and items opened from search per list, and up to 50 listening history entries. Your device also keeps playback positions, follows, saved episodes, your queue, liked topics and settings such as language. Signing out hides your account copy. Others may still see the original device library.</p>
+<h2 id="library-sync">Optional library sync</h2>
+<p>As of January 1, 2027, library sync is available in Google Play internal test version code 24 and TestFlight build 12. Earlier versions don’t sync your library.</p>
+<p>If you enable sync in Account after verifying your email, Firebase stores your follows, saved episodes, queue and liked topics. You can separately opt in to syncing playback positions and played marks, and listening history. Show IDs, episode matching IDs and timestamps can reveal what you listen to. Restoring items also contacts Apple and publishers. Stopping sync leaves cloud data in place. You can delete it from the same screen.</p>
+<p><a href="privacy-en.html#library-sync">Library sync and privacy</a> · <a href="delete-account-en.html#library-sync">How to delete synced data without closing your account</a></p>
 <h2 id="part-20">Clearing history</h2>
-<p>“Clear search and listening history” in Settings also clears preview history, playback positions and played marks. Manage follows, saved episodes, your queue and liked topics separately. We normally reuse related episode results for 3 hours, or for under 24 hours if a refresh fails. Clearing local data can’t recall information already sent.</p>
+<p>“Clear search and listening history” in Settings also clears preview history, playback positions and played marks. Manage follows, saved episodes, your queue and liked topics separately. We normally reuse related episode results for 3 hours, or for under 24 hours if a refresh fails. </p>
+<p>Clearing history affects the library currently on screen. Clear history separately in the original device library and in the account copy. If you sync listening history or playback positions, the next sync removes the cleared items from the cloud.</p>
 <h2 id="part-21">Accounts and guests</h2>
 <p>When you sign up or sign in, we send your email address and password to Firebase Authentication for processing in the US. We use email for verification and password resets. If you try to send support or join a party while signed out, Firebase can create a guest ID that remains even if the action fails.</p>
 <h2 id="part-22">Free support and listening parties</h2>
